@@ -4,7 +4,7 @@
         "title": "NexStatus",
         "author": "ILALEX",
         "category": "tool",
-        "version": "1.1.11",
+        "version": "1.3.0",
         "url": "https://github.com/jean-louis1776/nextendo-status",
         "license": "GPLv2",
         "description": "Live Nextendo status and lobbies",
@@ -20,12 +20,12 @@
             "url": "screen.png"
         },
         {
-            "url": "https://github.com/jean-louis1776/nextendo-status/releases/download/v1.1.11/nexstatus.apk",
+            "url": "https://github.com/jean-louis1776/nextendo-status/releases/download/v1.3.0/nexstatus.apk",
             "type": "update",
             "dest": "/switch/NexStatus/nexstatus.nro"
         },
         {
-            "url": "https://github.com/jean-louis1776/nextendo-status/releases/download/v1.1.11/nexstatus.zip",
+            "url": "https://github.com/jean-louis1776/nextendo-status/releases/download/v1.3.0/nexstatus.zip",
             "type": "zip",
             "zip": [
                 {
@@ -36,5 +36,5 @@
             ]
         }
     ],
-    "changelog": "v1.1.11\\nSwitch\\nExtract nexstatus.zip at the root of the SD card.\\n\\n Android\\nInstall nexstatus.apk. The Android app shows the same public server counts and, after sign-in, lobbies and players. It checks GitHub for a newer APK on launch."
+    "changelog": "v1.3.0\\nWhat's new\\n\\nSwitch homebrew and the Ultrahand overlay are 1.3.0. The Android app is 1.2.2.\\n\\n Switch\\n\\nMajor redesign of the homebrew app. Dark glass panels and the same accent colors as Android. The menu sits in a column on the left (Servers, Account, Credits), and the list or page is on the right.\\n\\n- Button hints are white circles with a centered letter, plus, or minus.\\n- The account card is only as tall as the name and friend code. Lobby cards in a row share the height of the taller card. The room name and places sit on the first line, the mode and state on the second.\\n- A player who is not in a lobby is shown by name only. Lobby N appears only when they are in a room.\\n- Credits show the author photo and the version. The version left the bottom bar.\\n- The server list scrolls far enough that the last game is fully on screen.\\n- Signing out while the account is still loading shows Sign in, not the previous name.\\n- The overlay stores the full renewed sign-in token, so lobbies keep loading after the old token expires.\\n\\nSet Ultrahand Overlay memory- to 8 MB- before opening the overlay. The 4 MB default is too small and can fail to load the overlay or crash Atmosphere.\\n\\n Android\\n\\nA player who is not in a lobby is shown by name only. Lobby N appears only when they are in a room.\\n\\n Switch\\nExtract nexstatus.zip at the root of the SD card.\\n\\n Android\\nInstall nexstatus.apk. This release updates the Android app to 1.2.2. It checks GitHub for a newer APK on launch.\\n\\nv1.1.11\\nSwitch\\nExtract nexstatus.zip at the root of the SD card.\\n\\n Android\\nInstall nexstatus.apk. The Android app shows the same public server counts and, after sign-in, lobbies and players. It checks GitHub for a newer APK on launch."
 }
