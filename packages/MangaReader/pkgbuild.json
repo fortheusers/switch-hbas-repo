@@ -1,0 +1,35 @@
+{
+    "package": "MangaReader",
+    "info": {
+        "title": "Manga Reader",
+        "author": "DAVID NICOLAY",
+        "category": "tool",
+        "version": "0.1.0",
+        "url": "https://github.com/nicolay555d-png/MangaReaderSwitch",
+        "license": "MIT",
+        "description": "Lector de manga y documentos",
+        "details": "Lector de manga y documentos para Nintendo Switch, pensado para leer c\u00f3modamente en la Switch Lite con pantalla t\u00e1ctil.\\n\\nAbre archivos desde la tarjeta micro SD o desde el sistema: PDF, CBZ, CBR, ZIP, RAR, EPUB, JPG y PNG.\\n\\nCaracter\u00edsticas:\\n- Zoom y desplazamiento con la pantalla t\u00e1ctil, como en un celular.\\n- Filtros para cambiar el color de las p\u00e1ginas y leer mejor.\\n- Vista de carpetas con la portada de cada manga o libro.\\n- Fondo personalizable:  blanco o negro.\\n- Controles con botones y joysticks para abrir archivos, cambiar de p\u00e1gina y orientar la imagen.\\n\\nC\u00f3digo abierto bajo licencia MIT.\\n\\nAI use: Mostly AI-generated. AI also used for: icon/banner art."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/nicolay555d-png/MangaReaderSwitch/releases/download/v0.1.0/Manga.Reader.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        }
+    ],
+    "changelog": "Primera versi\u00f3n p\u00fablica: lectura de manga y documentos con zoom t\u00e1ctil, filtros de color y portadas."
+}
