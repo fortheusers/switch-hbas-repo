@@ -1,0 +1,29 @@
+{
+    "package": "WhatsappNX",
+    "info": {
+        "title": "WhatsappNX",
+        "author": "switchhomebrewpeople",
+        "category": "tool",
+        "version": "whatsappNX",
+        "url": "https://github.com/qwertyuiopasqwdieqydi-ship-it/whatsappNX",
+        "license": "n/a",
+        "description": "https://github.com/qwertyuiopasqwdieqydi",
+        "details": "Standalone Nintendo Switch homebrew, based on the embedded QuickJS/Baileys engine from [WhatsApp Vita](https://github.com/figarocool/whatsapp-vita), commit `4961c4beabd7059bef55e0a5361e13327d251768`. The Switch connects directly to WhatsApp. There is no PC server to run alongside it.\\n\\nAI use: Co-written with AI."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/qwertyuiopasqwdieqydi-ship-it/whatsappNX/releases/download/whatsappNX/WhatsAppNX-1.00.nro",
+            "type": "update",
+            "dest": "/switch/WhatsappNX/WhatsAppNX-1.00.nro"
+        }
+    ],
+    "changelog": "v1.00\\n-calls\\n-chats\\n-videos"
+}
