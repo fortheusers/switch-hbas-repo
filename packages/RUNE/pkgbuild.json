@@ -4,7 +4,7 @@
         "title": "RUNE",
         "author": "tderop",
         "category": "tool",
-        "version": "v0.1.0-alpha",
+        "version": "0.1.0",
         "url": "https://github.com/tderop/RUNE",
         "license": "Non-AI PolyForm Noncommercial License 1.0.0",
         "description": "A GUI save editor for Breath of the Wild",
@@ -12,7 +12,7 @@
     },
     "assets": [
         {
-            "url": "https://github.com/tderop/RUNE/releases/download/v0.1.0-alpha/RUNE.nro",
+            "url": "https://github.com/tderop/RUNE/releases/download/0.1.0/RUNE.nro",
             "type": "update",
             "dest": "/switch/RUNE.nro"
         },
@@ -25,5 +25,5 @@
             "url": "screen.png"
         }
     ],
-    "changelog": "v0.1.0-alpha\\n\\nThis is the first publicly available pre-release build of RUNE."
+    "changelog": "v0.1.0\\nFirst Full Release of RUNE\\nThis is the first non-alpha release of RUNE. \\n\\nNot much has changed since alpha, as I plan to save larger changes for the next 0.1.x bump (built in backup restoration, maybe begin work on food support) - and 0.1.0-alpha proved to be quite stable. \\n\\n Changelogs\\n- Improved save slot presence validation logic\\n- Fixed a crash caused by pressing (+) during loading\\n- Improved user experience with editing the quick shot modifier\\n- Fixed an issue where the buff indicator star icon would show below the item icon after editing an inventory item\\n\\n Usage\\nAs always, please refer to the User Guide: https://github.com/tderop/RUNE/blob/main/GUIDE.md/installation for information on how to install and use RUNE.\\n\\nv0.1.0-alpha\\n\\nThis is the first publicly available pre-release build of RUNE."
 }
