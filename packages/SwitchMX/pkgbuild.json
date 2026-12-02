@@ -1,0 +1,29 @@
+{
+    "package": "SwitchMX",
+    "info": {
+        "title": "SwitchMX",
+        "author": "Farzin Abdi",
+        "category": "tool",
+        "version": "1.0.0",
+        "url": "https://github.com/Farzin-Abdi/SwitchMX",
+        "license": "GPLv3",
+        "description": "A modern media player",
+        "details": "A modern, touch-first media player for Nintendo Switch homebrew.\\nFilms, series, music, live TV, pictures and e-books, in one fast and polished app.\\n\\nAI use: Co-written with AI. AI also used for: description text."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/Farzin-Abdi/SwitchMX/releases/download/v1.0.0/SwitchMX.nro",
+            "type": "update",
+            "dest": "/switch/SwitchMX/SwitchMX.nro"
+        }
+    ],
+    "changelog": ""
+}
