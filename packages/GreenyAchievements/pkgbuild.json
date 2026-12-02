@@ -1,0 +1,51 @@
+{
+    "package": "GreenyAchievements",
+    "info": {
+        "title": "Greeny Achievements",
+        "author": "Jhondy",
+        "category": "tool",
+        "version": "1.0.3",
+        "url": "https://github.com/JhondyDario/Greeny",
+        "license": "GPLv2",
+        "description": "Achievement System for Nintendo Switch",
+        "details": "The first unofficial achievement system for the Nintendo Switch. Earn achievements while you play, level up and compete with friends.\\n\\nPlay your games as usual and Greeny lets you know the moment you earn an achievement, with a pop-up and a sound. Collect points, level up, earn badges and compare yourself with friends and players around the world.\\n\\nGreeny runs in the background while you play, tells you when you unlock an achievement and saves your progress. See it, share it and compare it here.\\n\\nAI use: Co-written with AI. AI also used for: icon/banner art."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        },
+        {
+            "url": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-overlay-source-1.0.3.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        },
+        {
+            "url": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny.nro",
+            "type": "update",
+            "dest": "/switch/GreenyAchievements/greeny.nro"
+        }
+    ],
+    "changelog": "Achievement pictures in the pop-up \u2013 when you earn an achievement while playing, the pop-up now shows its picture with a bronze, silver or gold frame. Greeny prepares the pictures of your installed games in the background.\\n\\nFriends who have it \u2013 open an achievement and see which of the people you follow already earned it (\"Ikki and 2 more have it\"). The website shows it too, on every game page.\\n\\nFollowers and following in the app \u2013 on your profile, press \u2212 to see who follows you and who you follow (X switches lists, A opens their profile).\\n\\nTilt the achievement \u2013 move the right stick while viewing an achievement to tilt its picture like a card. You can turn it off in Options \u2192 Motion.\\n\\nSounds in Tesla \u2013 the in-game overlay now clicks when you move, select and go back. It follows the app's sound setting.\\n\\nVersion change notice \u2013 if a game's achievements move to a new game version, you get a notification telling you to update the game. The website also shows the version next to each game.\\n\\nSmoother touch scrolling \u2013 lists now scroll like on a phone: they follow your finger and keep gliding after a quick swipe.\\n\\nNew buttons \u2013 in My games and inside a game, X switches list / grid and \u2212 opens Options or the filter. R3 shows or hides your friends' activity on the home screen.\\n\\nMusic \u2013 new song \"Ultraviolet melody\". New songs show a NEW tag and appear at the top until you download or pick them, you can reorder the list (X on a song, then up/down) and Y filters all / downloaded / not downloaded (\u2212 removes a song from the SD card).\\n\\nAnimated profile \u2013 numbers count up, the level bar fills and your picture sparkles. Turn it off in Options \u2192 Motion.\\n\\nBrowse faster \u2013 in Find, move the right stick up or down to jump letter by letter.\\n\\nThe welcome screen shows the app version, and Update Greeny is now at the top of Options \u2192 Help.\\n\\nOptions tabs are centered, and many small fixes."
+}
