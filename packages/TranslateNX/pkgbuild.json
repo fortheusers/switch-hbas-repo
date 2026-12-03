@@ -24,19 +24,19 @@
             "type": "zip",
             "zip": [
                 {
-                    "path": "/TranslateNX*/switch/TranslateNX.nro",
-                    "dest": "/switch/TranslateNX.nro",
+                    "path": "/switch/TranslateNX/TranslateNX.nro",
+                    "dest": "/switch/TranslateNX/TranslateNX.nro",
                     "type": "update"
                 },
                 {
-                    "path": "/TranslateNX*/switch/.overlays/translatenx.ovl",
+                    "path": "/switch/.overlays/translatenx.ovl",
                     "dest": "/switch/.overlays/translatenx.ovl",
                     "type": "update"
                 },
                 {
-                    "path": "/TranslateNX*/config/translate/config.ini",
-                    "dest": "/config/translate/config.ini",
-                    "type": "get"
+                    "path": "/config/translate/unifont.bin",
+                    "dest": "/config/translate/unifont.bin",
+                    "type": "update"
                 }
             ]
         },
