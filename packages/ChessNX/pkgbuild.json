@@ -1,0 +1,29 @@
+{
+    "package": "ChessNX",
+    "info": {
+        "title": "Chess NX",
+        "author": "Dany_BOMB",
+        "category": "game",
+        "version": "1",
+        "url": "https://github.com/DanyBOMB/Chess-NX",
+        "license": "n/a",
+        "description": "A chess client for Nintendo Switch!",
+        "details": "Chess NX v1.0 is the first public prototype of an independent Nintendo Switch homebrew chess application. This release introduces a fully graphical offline chess experience, allowing players to challenge a computer opponent across three difficulty levels: Easy, Medium and Hard.\\n\\nThe prototype includes Joy-Con controls, animated piece movements, match history navigation, standard chess rules, special moves and sound effects.\\n\\nThis version focuses on establishing the core gameplay experience. Online multiplayer and integrations with external chess services are not available yet, but may be considered for future releases.\\n\\nChess NX is still under active development. Bugs, incomplete features and compatibility issues may occur. Not all functionality has been verified on physical Nintendo Switch hardware.\\n\\nChess NX is an independent, unofficial project and is not affiliated with or endorsed by Nintendo, Chess.com or Lichess.\\n\\nAI use: Co-written with AI. AI also used for: description text."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/DanyBOMB/Chess-NX/releases/download/v1/chess-nx.nro",
+            "type": "update",
+            "dest": "/switch/ChessNX/chess-nx.nro"
+        }
+    ],
+    "changelog": "added this to the homebrew app yay"
+}
