@@ -1,0 +1,29 @@
+{
+    "package": "SEHubSaveEditor",
+    "info": {
+        "title": "SE Hub - Save Editor",
+        "author": "lehoaian",
+        "category": "tool",
+        "version": "1.0.0",
+        "url": "https://github.com/lehoaian/se-hub",
+        "license": "MIT",
+        "description": "Edit Switch game saves: BotW, TotK, D2R",
+        "details": "Save editor hub for Nintendo Switch. Lists, installs and updates the SE save editors so you can edit game saves right on the console - no PC, no save export/import.\\n\\nReleased: Zelda Breath of the Wild (BotW SE: hearts, stamina, Rupees, horses, inventory, teleport, map pins), Zelda Tears of the Kingdom (TotK SE: hearts, stamina, Zonai battery, Rupees, inventory with Fuse), Diablo II Resurrected (D2R SE: level, stats, gold, items, skill trees, waypoints).\\nComing soon: Diablo III, Xenoblade Chronicles 3, Persona 5 Royal, Monster Hunter Stories 2, Fire Emblem Three Houses.\\n\\nThe app list is loaded online, so new editors appear without updating SE Hub; a saved copy is used offline. Every download is checked with an Ed25519 signature before it is written to the SD card. Vietnamese and English.\\nNote: SE Hub itself is free and open source; some listed editors are paid apps with a free trial.\\n\\nAI use: Mostly AI-generated. AI also used for: description text."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/lehoaian/se-hub/releases/download/v1.0.0/se-hub.nro",
+            "type": "update",
+            "dest": "/switch/SEHubSaveEditor/se-hub.nro"
+        }
+    ],
+    "changelog": ""
+}
