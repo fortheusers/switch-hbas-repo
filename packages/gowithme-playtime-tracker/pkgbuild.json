@@ -1,0 +1,53 @@
+{
+    "package": "gowithme-playtime-tracker",
+    "info": {
+        "title": "Switch Playtime Tracker",
+        "author": "gowithme.club",
+        "category": "tool",
+        "version": "1.6.0",
+        "url": "https://github.com/gowithme-club/switch-playtime-tracker",
+        "license": "MIT",
+        "description": "Hours played in each game, synced to your gowithme.club profile",
+        "details": "An open-source homebrew playtime tracker for a modded Nintendo Switch running Atmosphere CFW. It records play time, play sessions and hours played in each game and syncs them to your gowithme.club profile. No Nintendo Switch Online needed. One installer app sets it up and links the console by a QR code.\n\n• Every play session with its start, end and length, read from the console's play journal.\n• Each user profile on the console tracked separately.\n• Live “playing now” status on your profile; a toast shows how long you played.\n• Days played offline are backfilled from the journal once the console is online.\n• Starts with the system and runs in the background.\n• The installer and notifications in 13 languages, following the console's.\n\nOpen gowithme.club in the homebrew menu: it installs the module, starts it without a reboot and shows a six-digit code with a QR code. Scan the QR code with your phone, or enter the code at gowithme.club/switch.\n\nRequires Atmosphere and a free gowithme.club account.\n\nAI use: Co-written with AI."
+    },
+    "changelog": "v1.6.0\n- Added the latest sessions sent from the console to the app's screen.\n- Added a message when Wi-Fi is off or the console has no internet.\n- Added a question at linking on a console with several users: which one is yours.\n- Added settings with a switch for the notification after a game.\n- Added Send a report to Help: support sees the tracker's logs from a five-character code.\n- Fixed the tracker stopping by itself while it uploads a long play history.\n- Fixed homebrew and forwarders in a long history reaching the site without their names.",
+    "assets": [
+        {
+            "url": "https://github.com/gowithme-club/switch-playtime-tracker/releases/download/v1.6.0/gowithme.club_v1.6.0.nro",
+            "dest": "/switch/gowithme.club.nro",
+            "type": "update"
+        },
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "screen1.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "screen2.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "screen3.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "screen4.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "screen5.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "screen6.png"
+        }
+    ]
+}
