@@ -1,0 +1,35 @@
+{
+    "package": "wireguard-nx",
+    "info": {
+        "title": "wireguard-nx",
+        "author": "UnderwaterOverground",
+        "category": "advanced",
+        "version": "1.3.0",
+        "url": "https://github.com/UnderwaterOverground/wireguard-nx",
+        "license": "GPLv2 / BSD-3",
+        "description": "Connect homebrew to your own WireGuard server",
+        "details": "WireGuard for the Nintendo Switch. wireguard-nx runs in the background and connects homebrew to your own WireGuard (or AmneziaWG) server, so you can use Moonlight, reach your NAS or use your home network away from home. No account or relay: just a standard WireGuard config.\\n\\nSetup: add the Switch as a peer on your server (Unraid, UniFi, OPNsense, pfSense, Fritz!Box, wg-easy, wg-quick...). Then open Ultrahand, choose WireGuard > Add config, scan the QR code and paste or upload the config from your phone or computer. Without Ultrahand, copy the .conf file to config/wireguard-nx on the SD card and restart.\\n\\nUnofficial project, not affiliated with Nintendo or the WireGuard project. WireGuard is a trademark of Jason A. Donenfeld.\\n\\nAfter installing, restart the console (a full restart, not sleep).\\n\\nRequires Atmosphère. Ultrahand Overlay is recommended: the app's overlay (L + D-pad Down + R3) is where you set it up and see its status.\\n\\nImportant: Install only one of tailscale-nx, wireguard-nx and zerotier-nx. Two running at once stop the console from booting. To switch, remove the other one in the App Store first, then restart.\\n\\nSupport: Discord https://discord.gg/GjUuBEqRYb or GitHub issues at https://github.com/UnderwaterOverground/wireguard-nx/issues. Include config/wireguard-nx/sysmodule.log."
+    },
+    "changelog": "v1.3.0\\nwireguard-nx 1.3.0 lets more homebrew use the tunnel, including SwitchWave and sphaira, and fixes homebrew failing to open next to some other sysmodules.\\n\\n## More apps use the tunnel\\n\\n- Homebrew that uses the Switch's system network service, like SwitchWave and sphaira, now goes through the tunnel too. Before, its connections to tunnel addresses never got there. If a system feature misbehaves with this on, `mitm_bsd_s=off` in `config/wireguard-nx/config.ini` turns it off.\\n- Apps that pick their own local port before connecting keep that port through the tunnel. Some file servers refused them before.\\n\\nThanks ViRb3, who found both in tailscale-nx.\\n\\n## Fixes\\n\\n- Homebrew no longer fails to open (\"The software was closed because an error occurred\") when wireguard-nx runs alongside some other sysmodules, such as switchRPC. wireguard-nx kept hold of the console's clock service, which only has room for so many, and now lets go right after reading the time.\\n- An app that opens more connections than wireguard-nx has room for now just gets an error on the extra one, instead of wireguard-nx stopping.\\n\\nwireguard-nx still uses exactly 2.5 MB of memory.",
+    "assets": [
+        {
+            "url": "https://github.com/UnderwaterOverground/wireguard-nx/releases/download/v1.3.0/wireguard-nx-1.3.0.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        },
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "screen1.png"
+        }
+    ]
+}
