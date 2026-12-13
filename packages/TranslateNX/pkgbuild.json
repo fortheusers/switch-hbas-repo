@@ -1,61 +1,61 @@
 {
-  "package": "TranslateNX",
-  "info": {
-    "title": "TranslateNX",
-    "author": "SertAy",
-    "category": "tool",
-    "version": "2.0.0-fix",
-    "url": "https://github.com/sertay1/TranslateNX",
-    "license": "Custom",
-    "description": "Real-time in-game translation overlay for Nintendo Switch",
-    "details": "Standalone real-time in-game translation overlay for Nintendo Switch (no PC/phone needed). Supports 102 languages with universal Unifont + RTL, in-game hotkeys, Smart Live Auto-Translate, 3 display modes, Wi-Fi QR key setup, and a built-in GitHub auto-updater.\n\nRequirements:\n• FW 23.x+ | Atmosphère 1.12.1+\n• Ultrahand 2.5.4+ | nx-ovlloader v2.0.3+\n• Overlay Memory: 10 MB (6 MB works in Classic List mode)"
-  },
-  "assets": [
-    {
-      "type": "icon",
-      "url": "icon.png"
+    "package": "TranslateNX",
+    "info": {
+        "title": "TranslateNX",
+        "author": "SertAy",
+        "category": "tool",
+        "version": "2.0.0",
+        "url": "https://github.com/sertay1/TranslateNX",
+        "license": "Custom",
+        "description": "Real-time in-game translation overlay for Nintendo Switch",
+        "details": "Standalone real-time in-game translation overlay for Nintendo Switch (no PC/phone needed). Supports 102 languages with universal Unifont + RTL, in-game hotkeys, Smart Live Auto-Translate, 3 display modes, Wi-Fi QR key setup, and a built-in GitHub auto-updater.\n\nRequirements:\n• FW 23.x+ | Atmosphère 1.12.1+\n• Ultrahand 2.5.4+ | nx-ovlloader v2.0.3+\n• Overlay Memory: 10 MB (6 MB works in Classic List mode)"
     },
-    {
-      "type": "banner",
-      "url": "screen.png"
-    },
-    {
-      "url": "https://github.com/sertay1/TranslateNX/releases/download/V2.0.0/TranslateNX_2.0.0.zip",
-      "type": "zip",
-      "zip": [
+    "assets": [
         {
-          "path": "/switch/TranslateNX/TranslateNX.nro",
-          "dest": "/switch/TranslateNX.nro",
-          "type": "update"
+            "type": "icon",
+            "url": "icon.png"
         },
         {
-          "path": "/switch/.overlays/translatenx.ovl",
-          "dest": "/switch/.overlays/translatenx.ovl",
-          "type": "update"
+            "type": "banner",
+            "url": "screen.png"
         },
         {
-          "path": "/config/translate/unifont.bin",
-          "dest": "/config/translate/unifont.bin",
-          "type": "update"
+            "url": "https://github.com/sertay1/TranslateNX/releases/download/V2.0.0/TranslateNX_2.0.0.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/switch/TranslateNX/TranslateNX.nro",
+                    "dest": "/switch/TranslateNX.nro",
+                    "type": "update"
+                },
+                {
+                    "path": "/switch/.overlays/translatenx.ovl",
+                    "dest": "/switch/.overlays/translatenx.ovl",
+                    "type": "update"
+                },
+                {
+                    "path": "/config/translate/unifont.bin",
+                    "dest": "/config/translate/unifont.bin",
+                    "type": "update"
+                }
+            ]
+        },
+        {
+            "type": "screenshot",
+            "url": "1.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "2.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "3.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "4.png"
         }
-      ]
-    },
-    {
-      "type": "screenshot",
-      "url": "1.png"
-    },
-    {
-      "type": "screenshot",
-      "url": "2.png"
-    },
-    {
-      "type": "screenshot",
-      "url": "3.png"
-    },
-    {
-      "type": "screenshot",
-      "url": "4.png"
-    }
-  ],
-  "changelog": "v2.0.0\n• In-game instant hotkey (default L3 + R3 or custom 2–3 button combo) & Smart Live Auto-Translate with motion filtering and persistent local cache\n• 3 Display Modes: Full Screen, Selected Area, and touch-scrollable Classic List\n• 102 target languages with auto source detection, universal unifont.bin fallback, and Arabic/Persian/Urdu/Hebrew RTL shaping\n• Redesigned touch-friendly TranslateNX.nro with live appearance preview, API key status/quota testing, local Wi-Fi QR dashboard, live config.ini reload, and built-in GitHub auto-updater\n• Important: Requires Firmware 23.x+, Atmosphère 1.12.1+, Ultrahand 2.5.4+, nx-ovlloader v2.0.3+, and Overlay Memory = 10 MB (6 MB supported in Classic List mode)."
+    ],
+    "changelog": "v2.0.0\\nTranslateNX v2.0.0\\n\\n🇬🇧 English- \\n\\nTranslateNX v2.0.0 is a major release that brings in-game hotkey translation, Smart Live Auto-Translate, 102 languages with universal font + RTL support, a redesigned touch-friendly companion app with a local Wi-Fi QR dashboard, and a built-in GitHub auto-updater- — all standalone on Nintendo Switch with no PC or phone required.\\n\\n ✨ What's New\\n\\n 🎮 Translation & Gameplay\\n- In-Game Instant Hotkey:- Translate on-screen text directly inside any game without opening the UltraHand menu (default L3 + R3, or record your own 2–3 button combo).\\n- Smart Live Auto-Translate:- Automatically detects new dialogue as you play, using motion filtering and a persistent local translation cache to save your API quota.\\n- 3 Display Modes:\\n  - Full Screen:- Places translated boxes directly over game text.\\n  - Selected Area:- Focus on a custom dialogue/subtitle region.\\n  - Classic List:- Touch-scrollable side panel (also works on 6 MB overlay memory).\\n\\n 🌍 Languages & Rendering\\n- 102 Target Languages (up from 20+):- Automatic source-language detection with all 102 language flags in the companion app.\\n- Universal Font & RTL Shaping:- Bundled unifont.bin fallback (57,086 BMP glyphs) plus full Arabic, Persian, Urdu, and Hebrew right-to-left (RTL) shaping — no more missing-glyph squares.\\n- Customizable Overlay Appearance:- Tune overlay visuals with a live preview directly inside TranslateNX.nro.\\n\\n 🛠️ Companion App, API Tools & Updates\\n- Local Wi-Fi / QR Dashboard:- Scan a QR code from your phone or PC on the same network to paste and edit API keys effortlessly without typing on Switch.\\n- Live Key Testing & Quota Tracking:- Test API keys (Active / Inactive) and monitor per-key quota usage for Google Cloud Vision, OCR.space, DeepL, Google Cloud Translate, and MyMemory.\\n- Live config.ini Reload:- Changes made via TranslateNX.nro, Wi-Fi QR, or SD card apply immediately without rebooting UltraHand.\\n- Full Touchscreen Support:- Tap and smooth finger-drag scrolling throughout TranslateNX.nro.\\n- Built-In GitHub Auto-Updater:- Update both the overlay and NRO directly from GitHub while keeping your existing config.ini intact.\\n\\n ⚠️ Requirements (Important When Upgrading from v1.x)\\n- Firmware:- 23.x+\\n- Atmosphère:- 1.12.1+\\n- Ultrahand-Overlay:- 2.5.4+\\n- nx-ovlloader:- v2.0.3+\\n- Overlay Memory:- 10 MB- (Ultrahand > + > System > Overlay Memory = 10 MB, then reboot) — increased from 8 MB in v1.x; 6 MB still works for Classic List mode.\\n\\n 💾 Installation / Upgrade\\n1. Download TranslateNX_2.0.0.zip- below and extract it directly to the root of your SD card:\\n   - switch/.overlays/translatenx.ovl\\n   - switch/TranslateNX/TranslateNX.nro\\n   - config/translate/unifont.bin\\n2. Your existing config/translate/config.ini is preserved (or created automatically on first launch).\\n3. (Alternatively, install or update directly via the Homebrew App Store.)\\n\\n\\n\\n TranslateNX v2.0.0\\n\\n🇹🇷 Türkçe\\n\\nTranslateNX v2.0.0; oyun içi kısayolla anlık çeviri, Akıllı Canlı Çeviri, evrensel font + RTL destekli 102 dil, yerel Wi-Fi QR panelli- yenilenmiş dokunmatik yardımcı uygulama ve dahili GitHub otomatik güncelleyici- getiren büyük güncellemedir — tamamen Nintendo Switch üzerinde, harici PC veya telefon gerekmeden çalışır.\\n\\n ✨ Yenilikler\\n\\n 🎮 Çeviri ve Oyun Deneyimi\\n- Oyun İçi Anlık Kısayol:- UltraHand menüsünü açmadan doğrudan oyundayken tek kısayolla çeviri yapın (varsayılan L3 + R3, veya kendi 2–3 tuşlu özel kombinasyonunuzu kaydedin).\\n- Akıllı Canlı Çeviri:- Oyun oynarken yeni diyalogları otomatik algılar; hareket filtresi ve kalıcı yerel çeviri önbelleği sayesinde API kotanızı korur.\\n- 3 Görüntüleme Modu:\\n  - Tam Ekran:- Çevirileri doğrudan oyun metinlerinin üzerine kutu olarak yerleştirir.\\n  - Seçili Alan:- Yalnızca belirlediğiniz altyazı/diyalog bölgesini çevirir.\\n  - Klasik Liste:- Parmağınızla kaydırılabilir yan panel (6 MB overlay belleğinde de sorunsuz çalışır).\\n\\n 🌍 Dil ve Yazı Desteği\\n- 102 Hedef Dil (20+'dan yükseltildi):- Oyunun kaynak dilini otomatik algılar; yardımcı uygulamada 102 dil bayrağıyla hızlı seçim sunar.\\n- Evrensel Font ve RTL Desteği:- Dahili unifont.bin yedeği (57.086 BMP glifi) ve Arapça, Farsça, Urduca, İbranice için tam sağdan sola (RTL) şekillendirme — artık eksik karakter kutusu çıkmaz.\\n- Özelleştirilebilir Görünüm:- Overlay görünüm ayarlarını TranslateNX.nro içinde canlı önizlemeyle düzenleyin.\\n\\n 🛠️ Yardımcı Uygulama, API Araçları ve Güncelleme\\n- Yerel Wi-Fi / QR Paneli:- Switch'te uzun anahtar yazmakla uğraşmadan aynı Wi-Fi'daki telefon veya PC'nizden QR kodu okutup API anahtarlarını kolayca yapıştırın.\\n- Canlı Anahtar Testi ve Kota Takibi:- Google Cloud Vision, OCR.space, DeepL, Google Cloud Translate ve MyMemory için anahtarların Aktif/Pasif durumunu ve kalan kotayı anında görün.\\n- Anlık config.ini Yenileme:- TranslateNX.nro, Wi-Fi QR veya SD kart üzerinden yapılan değişiklikler UltraHand'i yeniden başlatmadan geçerli olur.\\n- Tam Dokunmatik Ekran Desteği:- TranslateNX.nro içinde dokunma ve parmakla akıcı kaydırma desteği.\\n- Dahili GitHub Otomatik Güncelleyici:- Mevcut config.ini ayarlarınız korunarak hem overlay'i hem NRO'yu doğrudan GitHub üzerinden güncelleyin.\\n\\n ⚠️ Gereksinimler (v1.x'ten Yükseltirken Önemli)\\n- Firmware:- 23.x+\\n- Atmosphère:- 1.12.1+\\n- Ultrahand-Overlay:- 2.5.4+\\n- nx-ovlloader:- v2.0.3+\\n- Overlay Belleği:- 10 MB- (Ultrahand > + > System > Overlay Memory = 10 MB yapıp konsolu yeniden başlatın) — v1.x'teki 8 MB'den yükseltildi; Klasik Liste modu 6 MB'de çalışmaya devam eder.\\n\\n 💾 Kurulum / Güncelleme\\n1. Aşağıdaki TranslateNX_2.0.0.zip- dosyasını indirip doğrudan SD kartınızın ana dizinine çıkartın:\\n   - switch/.overlays/translatenx.ovl\\n   - switch/TranslateNX/TranslateNX.nro\\n   - config/translate/unifont.bin\\n2. Mevcut config/translate/config.ini dosyanız korunur (yoksa ilk açılışta otomatik oluşturulur).\\n3. (Alternatif olarak Homebrew App Store üzerinden otomatik kurabilir veya güncelleyebilirsiniz.)\\n\\nv2.0.0\n• In-game instant hotkey (default L3 + R3 or custom 2–3 button combo) & Smart Live Auto-Translate with motion filtering and persistent local cache\n• 3 Display Modes: Full Screen, Selected Area, and touch-scrollable Classic List\n• 102 target languages with auto source detection, universal unifont.bin fallback, and Arabic/Persian/Urdu/Hebrew RTL shaping\n• Redesigned touch-friendly TranslateNX.nro with live appearance preview, API key status/quota testing, local Wi-Fi QR dashboard, live config.ini reload, and built-in GitHub auto-updater\n• Important: Requires Firmware 23.x+, Atmosphère 1.12.1+, Ultrahand 2.5.4+, nx-ovlloader v2.0.3+, and Overlay Memory = 10 MB (6 MB supported in Classic List mode)."
 }
