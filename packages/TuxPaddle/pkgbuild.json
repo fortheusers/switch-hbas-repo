@@ -1,0 +1,35 @@
+{
+    "package": "TuxPaddle",
+    "info": {
+        "title": "Tux Paddle",
+        "author": "effL",
+        "category": "game",
+        "version": "1.3",
+        "url": "https://github.com/git-effl/Tux-Paddle",
+        "license": "GPLv3",
+        "description": "Ping Pong with Tux(Linux) and Konqi(KDE)",
+        "details": "A fork of the Scratch Version of NateXS's Ping Pong game, built on NateXS's runtime for Scratch. Based on Tux,the mascot for Linux,and Konqi,the mascot for KDE.\\nYou can play with a CPU or online! (Online Multiplayer is W.I.P,we're trying to fix it).\\n\\nCredits & Licensing:\\n\\nThis project relies on:\\n\\nThe Scratch Version of NateXS's Ping Pong game in Scratch.\\n\\nOriginal Authors: NateXS and Dogo2009,aka Dogo6647 in GitHub\\n\\nThe Original Base for the Scratch port is created by NateXS and its licensed under the MIT license,check the LICENSE-MIT file for more details.\\n\\nEngine: Based on NateXS's runtime for Scratch. licensed under the LGPL3,check the LICENSE file for more details.\\n\\nFonts: Grand9K Pixel is created by Jayvee D. Enaguas and licensed under the CC BY-SA 3.0,check GRAND9KPIXEL-LICENSE.txt for more details, Noto Sans is licensed under the SIL Open Font License,check NOTOSANS-LICENSE.txt for more details.\\n\\nCharacters: Tux is originally drawn by Larry Ewing,designed in GIMP,\\n\\nAI use: Human-written."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/git-effl/Tux-Paddle/releases/download/v1.3/tuxpaddle-wiiu.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        }
+    ],
+    "changelog": ""
+}
