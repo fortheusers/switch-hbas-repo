@@ -1,0 +1,29 @@
+{
+    "package": "LocalSendNX",
+    "info": {
+        "title": "LocalSend NX",
+        "author": "azselim",
+        "category": "tool",
+        "version": "0.3.1",
+        "url": "https://github.com/azselim/localsend-nx",
+        "license": "Apache v2",
+        "description": "\"Airdrop\" files and text to your Switch",
+        "details": "LocalSend is a free, open-source AirDrop alternative for Windows, macOS, Linux, Android and iOS. Devices on the same network find each other and transfer files directly, with no internet, account or cloud involved.\\n\\nLocalSend NX brings that to a Switch running homebrew. Get screenshots and clips off the console in a few button presses, drop a homebrew .nro or backup .nsp onto the SD card from your phone, or send a Wi-Fi password to your laptop. \\n\\nAI use: Co-written with AI."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/azselim/localsend-nx/releases/download/v0.3.1/localsend-nx.nro",
+            "type": "update",
+            "dest": "/switch/LocalSendNX/localsend-nx.nro"
+        }
+    ],
+    "changelog": ""
+}
