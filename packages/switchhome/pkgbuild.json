@@ -1,0 +1,35 @@
+{
+    "package": "switchhome",
+    "info": {
+        "title": "switch-home",
+        "author": "luizfbalves",
+        "category": "advanced",
+        "version": "0.7.0",
+        "url": "https://github.com/eqnx-emu/switch-home",
+        "license": "GPLv2",
+        "description": "Clean, modern HOME menu for Atmosph\u00e8re",
+        "details": "Switch Home replaces the HOME menu (qlaunch) on Atmosph\u00e8re with a clean, minimal launcher. No eShop, News or NSO. BETA (0.3.x): keep an SD backup.\\n\\nFEATURES\\n- Games and homebrew tabs, custom order and folders\\n- Sort, filter, favorites and search\\n- Album screenshots in the spotlight\\n- Play stats\\n- Light/dark themes, wallpapers, theme packs, music\\n- Lock screen with PIN\\n- Shortcuts to sites and homebrew with arguments\\n- Separate emuMMC/sysMMC layouts\\n- Sysmodules, performance and power options\\n- Opens games without the required update\\n- English and Portuguese, touch support\\n- Updates from GitHub with automatic backup\\n\\nSAFE MODE\\nAfter repeated boot failures, the console goes back to the official HOME menu on its own.\\n\\nUNINSTALL\\nDelete atmosphere/contents/0100000000001000 and reboot.\\n\\nSource: https://github.com/eqnx-emu/switch-home\\n\\nAI use: AI-generated, not reviewed line by line. AI also used for: icon/banner art, description text."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/eqnx-emu/switch-home/releases/download/v0.7.0/switch-home-sd.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        }
+    ],
+    "changelog": ""
+}
