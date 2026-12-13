@@ -1,0 +1,40 @@
+{
+    "package": "JoyConTester3000",
+    "info": {
+        "title": "JoyCon Tester 3000",
+        "author": "Seiya",
+        "category": "tool",
+        "version": "1.0.0",
+        "url": "https://github.com/adityaerha-create/JoyConTester3000",
+        "license": "MIT",
+        "description": "Joy-Con Drift, Button & Sensor Tester",
+        "details": "JoyCon Tester 3000 is an all-in-one hardware diagnostic utility for Nintendo Switch controllers and sensors.\\n\\nFeatures:\\n- Real-time button input tester with visual feedback\\n- Analog stick drift, circularity, and deadzone analyzer\\n- 6-axis gyroscope and accelerometer live telemetry\\n- HD Rumble motor test patterns\\n- NFC / Amiibo tag reader check\\n- Multi-touch screen digitizer test\\n\\nSupported Modes:\\n- Handheld Mode & single rail-attached Joy-Con\\n- Wireless Dual Joy-Con (single slot & split pair)\\n- Single Joy-Con (Left / Right) & Pro Controller\\n- Works in both Applet Mode and Title Override\\n\\nAI use: Mostly AI-generated. AI also used for: description text."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/adityaerha-create/JoyConTester3000/releases/download/v1.0.0/JoyConTester3000-v1.0.0.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        },
+        {
+            "url": "https://github.com/adityaerha-create/JoyConTester3000/releases/download/v1.0.0/JoyConTester3000.nro",
+            "type": "update",
+            "dest": "/switch/JoyConTester3000/JoyConTester3000.nro"
+        }
+    ],
+    "changelog": "Initial v1.0.0 release with button, stick drift, 6-axis gyro, HD Rumble, NFC, and touchscreen diagnostics."
+}
