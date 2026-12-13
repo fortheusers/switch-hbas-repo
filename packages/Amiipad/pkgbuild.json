@@ -1,0 +1,29 @@
+{
+    "package": "Amiipad",
+    "info": {
+        "title": "Amiipad",
+        "author": "toadharvard",
+        "category": "tool",
+        "version": "1.2.0",
+        "url": "https://github.com/toadharvard/amiipad",
+        "license": "GPLv3",
+        "description": "Pro Controller + amiibo pad over BT",
+        "details": "Use a modded Switch as a wireless Pro Controller with virtual amiibo and gyro. Works on Lite, v1, v2, and OLED, and pairs over Bluetooth with Switch 2, Switch, macOS, Windows, Linux, and Steam Deck.\\n\\nPut your own NTAG215 .bin files in sdmc:/switch/amiipad/amiibo/. No dumps are bundled. Artwork caches on SD, and the Update button updates game compatibility and the NRO.\\n\\nAI use: Mostly AI-generated."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/toadharvard/amiipad/releases/download/v1.2.0/amiipad.nro",
+            "type": "update",
+            "dest": "/switch/Amiipad/amiipad.nro"
+        }
+    ],
+    "changelog": "Initial release: Pro Controller emulation with gyro, virtual amiibo NFC, game filter, and updater."
+}
