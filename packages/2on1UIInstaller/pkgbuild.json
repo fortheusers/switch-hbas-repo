@@ -1,0 +1,29 @@
+{
+    "package": "2on1UIInstaller",
+    "info": {
+        "title": "2on1 UI Installer",
+        "author": "natsumecy",
+        "category": "tool",
+        "version": "0.3.1",
+        "url": "https://github.com/natsumecy/2on1-installer",
+        "license": "MIT",
+        "description": "Switch 2 system UI on your Switch",
+        "details": "Brings the look and feel of the Switch 2 system UI to the original Switch: focus rings, cards, toggles, dialogs, notifications, lock screen, quick settings, colours and layouts across HOME and the system applets.\\n\\nThe app builds 2on1 UI on the console from the console's own system files and installs it in seconds. No PC, no dumps, no prod.keys. Choose which screens to install; light and dark themes supported. English, Chinese and Japanese.\\n\\nNo system file is changed: everything goes to atmosphere/contents on the SD card and Atmosphere loads it at boot. A backup is made before every install; restore any backup or remove 2on1 UI from the app.\\n\\nRequires Atmosphere, firmware 23.5.0 (the only tested version; every file is checked first). Don't mix with NXThemes Installer or other theme tools.\\n\\nContains no Nintendo files. Unofficial fan project, not affiliated with Nintendo. Use at your own risk.\\n\\nAI use: AI-assisted."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/natsumecy/2on1-installer/releases/download/v0.3.1/2on1-installer.nro",
+            "type": "update",
+            "dest": "/switch/2on1UIInstaller/2on1-installer.nro"
+        }
+    ],
+    "changelog": "First release of 2on1 UI Installer."
+}
