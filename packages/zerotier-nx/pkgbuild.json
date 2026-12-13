@@ -1,0 +1,35 @@
+{
+    "package": "zerotier-nx",
+    "info": {
+        "title": "zerotier-nx",
+        "author": "UnderwaterOverground",
+        "category": "advanced",
+        "version": "1.1.0",
+        "url": "https://github.com/UnderwaterOverground/zerotier-nx",
+        "license": "GPLv2 / BSD-3 / MPL-2.0",
+        "description": "Put your Switch on your ZeroTier network",
+        "details": "ZeroTier for the Nintendo Switch. zerotier-nx runs in the background and connects homebrew to your ZeroTier network, so you can stream from your PC with Moonlight, reach your NAS or use your home network away from home. No port forwarding or server of your own needed.\\n\\nSetup: open Ultrahand, choose ZeroTier > Network and enter your 16-character network ID. After the Switch creates its identity (about two minutes after the first boot) the overlay shows its 10-character ID: authorise it in your network's member list at my.zerotier.com or in your own controller.\\n\\nUnofficial project, not affiliated with Nintendo or ZeroTier, Inc. ZeroTier is a trademark of ZeroTier, Inc.\\n\\nAfter installing, restart the console (a full restart, not sleep).\\n\\nRequires Atmosphère. Ultrahand Overlay is recommended: the app's overlay (L + D-pad Down + R3) is where you set it up and see its status.\\n\\nImportant: Install only one of tailscale-nx, wireguard-nx and zerotier-nx. Two running at once stop the console from booting. To switch, remove the other one in the App Store first, then restart.\\n\\nSupport: Discord https://discord.gg/YgHetJguaF or GitHub issues at https://github.com/UnderwaterOverground/zerotier-nx/issues. Include config/zerotier-nx/sysmodule.log."
+    },
+    "changelog": "v1.1.0\\nzerotier-nx 1.1.0 lets more homebrew reach your ZeroTier network, including SwitchWave and sphaira, and fixes homebrew failing to open next to some other sysmodules.\\n\\n## More apps reach your network\\n\\n- Homebrew that uses the Switch's system network service, like SwitchWave and sphaira, now goes through your ZeroTier network too. Before, its connections to network addresses never got there. If a system feature misbehaves with this on, `mitm_bsd_s=off` in `config/zerotier-nx/config.ini` turns it off.\\n- Apps that pick their own local port before connecting keep that port over your network. Some file servers refused them before.\\n\\nThanks ViRb3, who found both in tailscale-nx.\\n\\n## Fixes\\n\\n- Homebrew no longer fails to open (\"The software was closed because an error occurred\") when zerotier-nx runs alongside some other sysmodules, such as switchRPC. zerotier-nx kept hold of the console's clock service, which only has room for so many, and now lets go right after reading the time.\\n- An app that opens more connections than zerotier-nx has room for now just gets an error on the extra one, instead of zerotier-nx stopping.\\n\\nzerotier-nx still uses exactly 2.5 MB of memory.",
+    "assets": [
+        {
+            "url": "https://github.com/UnderwaterOverground/zerotier-nx/releases/download/v1.1.0/zerotier-nx-1.1.0.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        },
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "screen1.png"
+        }
+    ]
+}
