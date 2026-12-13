@@ -4,7 +4,7 @@
         "title": "YTB Player",
         "author": "muratgokce",
         "category": "tool",
-        "version": "1.1.0",
+        "version": "1.1.1",
         "url": "https://github.com/murat303/ytb-player",
         "license": "GPLv3",
         "description": "YouTube, laid out like the tablet app",
@@ -21,10 +21,10 @@
             "url": "screen.png"
         },
         {
-            "url": "https://github.com/murat303/ytb-player/releases/download/v1.1.0/ytb-player.nro",
+            "url": "https://github.com/murat303/ytb-player/releases/download/v1.1.1/ytb-player.nro",
             "type": "update",
             "dest": "/switch/ytb-player/ytb-player.nro"
         }
     ],
-    "changelog": "1.1.0: the first release."
+    "changelog": "v1.1.1\\nLive streams now play (1).\\n\\n Fixed\\n- Live streams open at the live edge with a light playlist. Before, the app fetched the whole one-hour playlist of the stream again for every few seconds of video.\\n- A live stream is no longer treated like a video: no \"resume where you left off\", no saved position, no autoplay countdown, no seeking. The bar shows \"Live\".\\n- When a live stream ends or the connection drops, the player says so; press A to reconnect.\\n- Live badges show in every language (they were missing in Turkish and Korean), and the recording of a past broadcast plays as a normal video with seeking.\\n\\n Install\\nCopy ytb-player.nro to sdmc:/switch/ytb-player/ytb-player.nro over the old one, or update from the Homebrew App Store. Your settings, history and login stay.\\n\\nSHA256SUMS.txt holds the file's checksum.\\n\\n1.1.0: the first release."
 }
