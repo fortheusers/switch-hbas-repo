@@ -1,0 +1,29 @@
+{
+    "package": "ActivityLog",
+    "info": {
+        "title": "Activity Log",
+        "author": "Jideeh",
+        "category": "tool",
+        "version": "1.1.0",
+        "url": "https://github.com/Jideeh1/NX-Activity-Log",
+        "license": "n/a",
+        "description": "Tracks playtime",
+        "details": "Activity Log from 3DS brought over to Switch. UI was heavily inspired by iiSU.\\n\\nAI use: AI-assisted. AI also used for: description text."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/Jideeh1/NX-Activity-Log/releases/download/v1.1.0/activity-log.nro",
+            "type": "update",
+            "dest": "/switch/ActivityLog/activity-log.nro"
+        }
+    ],
+    "changelog": ""
+}
