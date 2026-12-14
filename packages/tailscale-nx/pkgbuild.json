@@ -1,0 +1,35 @@
+{
+    "package": "tailscale-nx",
+    "info": {
+        "title": "tailscale-nx",
+        "author": "UnderwaterOverground",
+        "category": "advanced",
+        "version": "1.5.0",
+        "url": "https://github.com/UnderwaterOverground/tailscale-nx",
+        "license": "GPLv2 / BSD-3",
+        "description": "Put your Switch on your Tailscale network",
+        "details": "Tailscale for the Nintendo Switch. tailscale-nx runs in the background and puts the Switch on your Tailscale network (tailnet), so homebrew such as Moonlight can reach your PC, NAS and other devices by their tailnet address or name from anywhere, without opening ports on your router.\\n\\nSetup: after the restart, wait for a \"Tailscale: log in needed\" notification, open Ultrahand, choose Tailscale and scan the QR code with your phone to log in. A free Tailscale account works, and so does a headscale server. Disable key expiry for the Switch in the Tailscale admin console so it doesn't log out after 180 days.\\n\\nUnofficial community project, not affiliated with Tailscale Inc. or Nintendo.\\n\\nAfter installing, restart the console (a full restart, not sleep).\\n\\nRequires Atmosphère. Ultrahand Overlay is recommended: the app's overlay (L + D-pad Down + R3) is where you set it up and see its status.\\n\\nImportant: Install only one of tailscale-nx, wireguard-nx and zerotier-nx. Two running at once stop the console from booting. To switch, remove the other one in the App Store first, then restart.\\n\\nSupport: Discord https://discord.gg/GjUuBEqRYb or GitHub issues at https://github.com/UnderwaterOverground/tailscale-nx/issues. Include config/tailscale-nx/sysmodule.log."
+    },
+    "changelog": "v1.5.0\\ntailscale-nx 1.5.0 lets more homebrew reach your tailnet, including SwitchWave and sphaira, and fixes homebrew failing to open next to some other sysmodules.\\n\\n## More apps reach your tailnet\\n\\n- Homebrew that uses the Switch's system network service, like SwitchWave and sphaira, now goes through your tailnet too. Before, its connections to tailnet addresses never got there. If a system feature misbehaves with this on, `mitm_bsd_s=off` in `config/tailscale-nx/config.ini` turns it off.\\n- Apps that pick their own local port before connecting keep that port over your tailnet. Some file servers refused them before.\\n- MagicDNS: extra DNS records your tailnet hands out (headscale's `extra_records`, for example) now resolve on the Switch too, alongside your devices' names.\\n\\nThanks ViRb3, who found all three and sent the fixes in #12.\\n\\n## Fixes\\n\\n- Homebrew no longer fails to open (\"The software was closed because an error occurred\") when tailscale-nx runs alongside some other sysmodules, such as switchRPC. tailscale-nx kept hold of the console's clock service, which only has room for so many, and now lets go right after reading the time.\\n- An app that opens more connections than tailscale-nx has room for now just gets an error on the extra one, instead of tailscale-nx stopping.\\n\\ntailscale-nx still uses exactly 2.5 MB of memory.",
+    "assets": [
+        {
+            "url": "https://github.com/UnderwaterOverground/tailscale-nx/releases/download/v1.5.0/tailscale-nx-1.5.0.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        },
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "screen1.png"
+        }
+    ]
+}
