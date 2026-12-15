@@ -1,0 +1,40 @@
+{
+    "package": "HolyBible",
+    "info": {
+        "title": "Holy Bible",
+        "author": "eudanh",
+        "category": "tool",
+        "version": "0.1.0",
+        "url": "https://github.com/eudanh/HolyBibleSwitch",
+        "license": "GPLv3",
+        "description": "Holy Bible reader offline",
+        "details": "Read the complete 66-book Holy Bible completely offline\\n\\nFeatures:\\n- 24 Evangelical Bible translations across 6 languages (Portuguese, English, Spanish, French, German, and Italian), with automatic system language detection.\\n- Verse-by-verse reading guide & pastel highlighter (7 styles) with smooth D-Pad and Left Analog Stick navigation.\\n- Instant full-Bible search using the native system keyboard, supporting words and direct references (e.g. John 3:16).\\n- Daily automatic Verse of the Day, Bookmarks, and a 365-day 1-Year Reading Plan with saved progress.\\n- Full Joy-Con, Pro Controller, and Touchscreen support.\\n\\nAI use: Co-written with AI. AI also used for: description text."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/eudanh/HolyBibleSwitch/releases/download/v0.1.0/HolyBible.nro",
+            "type": "update",
+            "dest": "/switch/HolyBible/HolyBible.nro"
+        },
+        {
+            "url": "https://github.com/eudanh/HolyBibleSwitch/releases/download/v0.1.0/HolyBible.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        }
+    ],
+    "changelog": ""
+}
