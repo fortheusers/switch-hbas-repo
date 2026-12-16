@@ -1,0 +1,29 @@
+{
+    "package": "pedroswitch",
+    "info": {
+        "title": "pedroswitch",
+        "author": "100COOKIES",
+        "category": "_misc",
+        "version": "1.0.0",
+        "url": "https://github.com/TitusKenshin/pedroswitch",
+        "license": "n/a",
+        "description": "pedroswitch is pedroswitch",
+        "details": "A Switch port of oscii57's ingenious pedrowii\\n\\nAI use: AI-generated, not reviewed line by line."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/TitusKenshin/pedroswitch/releases/download/v1.0.0/pedroswitch.nro",
+            "type": "update",
+            "dest": "/switch/pedroswitch/pedroswitch.nro"
+        }
+    ],
+    "changelog": ""
+}
