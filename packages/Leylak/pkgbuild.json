@@ -1,0 +1,70 @@
+{
+    "package": "Leylak",
+    "info": {
+        "title": "Leylak",
+        "author": "miyqwx",
+        "category": "tool",
+        "version": "1.0.0",
+        "url": "https://github.com/miyqwx-dev/leylak",
+        "license": "GPL-3.0",
+        "description": "A Material 3 home for your homebrew",
+        "details": "A homebrew menu with the look and feel of a Pixel.\\n- Lock screen with 127 clocks, and a clock widget for the home screen\\n- Colors that follow your wallpaper, in light and dark\\n- Dock, drag and drop, and folders in any size\\n- App drawer with search and six icon shapes\\n- Quick settings, gestures and a built-in file manager\\n- Works with touch and with the controller\\n- 17 languages (the new screens are in English and Turkish so far)\\n\\nLeylak is a fork of Sphaira by ITotalJustice and contributors. The lock screen clocks come from Project Mist OS (Mistify by kenway214).\\n\\nOpen Leylak like any other app, or use Leylak Installer to make it your default homebrew menu. Your old menu is kept, and one button brings it back.\\n\\nFor all features, open the homebrew menu over a game and not from the album.\\n\\nAI use: Co-written with AI. AI also used for: icon/banner art, description text."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/miyqwx-dev/leylak/releases/download/v1.0.0/Leylak.nro",
+            "type": "update",
+            "dest": "/switch/Leylak/Leylak.nro"
+        },
+        {
+            "url": "https://github.com/miyqwx-dev/leylak/releases/download/installer/Leylak-Installer.nro",
+            "type": "update",
+            "dest": "/switch/Leylak-Installer/Leylak-Installer.nro"
+        },
+        {
+            "type": "screenshot",
+            "url": "https://raw.githubusercontent.com/miyqwx-dev/leylak/main/store/screenshots/1-home.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "https://raw.githubusercontent.com/miyqwx-dev/leylak/main/store/screenshots/2-lock-screen.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "https://raw.githubusercontent.com/miyqwx-dev/leylak/main/store/screenshots/3-app-drawer.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "https://raw.githubusercontent.com/miyqwx-dev/leylak/main/store/screenshots/4-quick-settings.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "https://raw.githubusercontent.com/miyqwx-dev/leylak/main/store/screenshots/5-folders.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "https://raw.githubusercontent.com/miyqwx-dev/leylak/main/store/screenshots/6-settings-apps.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "https://raw.githubusercontent.com/miyqwx-dev/leylak/main/store/screenshots/7-files.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "https://raw.githubusercontent.com/miyqwx-dev/leylak/main/store/screenshots/8-more-clocks.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "https://raw.githubusercontent.com/miyqwx-dev/leylak/main/store/screenshots/9-installer.png"
+        }
+    ],
+    "changelog": "1.0.0\\nFirst release."
+}
