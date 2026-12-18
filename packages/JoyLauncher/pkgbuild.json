@@ -1,0 +1,38 @@
+{
+    "package": "JoyLauncher",
+    "info": {
+        "title": "Joy Launcher",
+        "author": "JyJyLab",
+        "category": "tool",
+        "version": "1.8.2",
+        "url": "https://github.com/JyJyLab/JoyLauncher",
+        "license": "GPL-3.0",
+        "description": "Game launcher for the Switch: browse your collection by category and start games with RetroArch cores or standalone emulators",
+        "details": "Joy Launcher is a homebrew game launcher for the Nintendo Switch. Put a Pegasus ROM pack (metadata.pegasus.txt) or plain ROM folders under /roms and the launcher reads them, shows the games by category (with box art, screenshots or a frame grabbed from the preview video) and starts the selected game with RetroArch cores or a standalone emulator such as PPSSPP, DraStic, NetherSX2, ARMSX2-NX or Dekopon.\n\nFeatures\n- Per-system and per-folder emulator assignment, automatic detection when a core is installed; per-game emulator override and ROM delete\n- Seven theme packs included in the release (basic, retro, and fan-made themes), theme layout files (layout.txt) to redesign the screen, per-category backgrounds and BGM\n- Favorites, recently played, view tabs (ZL/ZR), custom categories, homebrew favorites, Korean / English interface\n- Receive themes from a PC over FTP, stock themes can be downloaded from inside the launcher\n- Automatic update check from GitHub Releases (the launcher only)\n- Optional: set Joy Launcher as the default homebrew menu, and restore the original menu from the same options screen at any time\n\nWhat this package installs\n- Only /switch/JoyLauncher/joylauncher.nro. It does not touch hbmenu.nro or anything else on the SD card until you choose to replace the homebrew menu yourself, and that can be undone from Options.\n- Theme packs are not bundled here (the full release zip has them). Download them in the launcher (Options → Theme settings → Download stock themes) or from the release page.\n\nWhat is NOT included\n- No ROMs, disc images, BIOS files or title keys\n- No emulators or RetroArch cores: install those separately; the launcher only starts them\n\nRequires: a way to run homebrew (Atmosphere / hbmenu), and your own ROM folder on the SD card.",
+        "binary": "/switch/JoyLauncher/joylauncher.nro"
+    },
+    "changelog": "1.8.2\n- PS2 ARMSX2-NX (NaGaa95 build) now starts the game: that build ignores a ROM path argument, so the launcher writes its launch.ini and starts its core directly, then returns to Joy Launcher\n- Emulator picker labels tell the two ARMSX2-NX builds apart\n\n1.8.1 / 1.8.0\n- mupen64plus-nx (N64) and yabasanshiro (Saturn) core support, per-game emulator assignment, ROM delete from the game list\n- Theme packs per aspect ratio, list edge fade, screenshot grid layouts\n\n1.7.0\n- ARMSX2-NX auto detection, edge fade crop fix, per-aspect theme layouts\n\n1.6.x\n- Text contrast auto adjustment, motion curves (smooth/spring), cell shadow and outline, rise transition",
+    "assets": [
+        {
+            "url": "https://github.com/JyJyLab/JoyLauncher/releases/download/v1.8.2/joylauncher.nro",
+            "dest": "/switch/JoyLauncher/joylauncher.nro",
+            "type": "update"
+        },
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "screen1.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "screen2.png"
+        }
+    ]
+}
