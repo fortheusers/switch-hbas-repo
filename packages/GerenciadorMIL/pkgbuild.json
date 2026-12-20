@@ -2,13 +2,13 @@
     "package": "GerenciadorMIL",
     "info": {
         "title": "Gerenciador M.I.L.",
-        "author": "M.I.L. Tradu\u00e7\u00f5es",
+        "author": "M.I.L. Traduções",
         "category": "tool",
-        "version": "1.0",
+        "version": "2.0.0",
         "url": "https://github.com/nekkk/mil-manager",
         "license": "All Rights Reserved",
-        "description": "Baixar tradu\u00e7\u00f5es para jogos",
-        "details": "Na homebrew vc vai encontrar;\\nTradu\u00e7\u00f5es e Dublagens:\\nModifica\u00e7\u00f5es (Mods):\\nCat\u00e1logo de Cheats: \\nSave Games:"
+        "description": "Baixar traduções para jogos",
+        "details": "Na homebrew vc vai encontrar;\\nTraduções e Dublagens:\\nModificações (Mods):\\nCatálogo de Cheats: \\nSave Games:"
     },
     "assets": [
         {
@@ -20,10 +20,10 @@
             "url": "screen.png"
         },
         {
-            "url": "https://github.com/nekkk/mil-manager/releases/download/v1.0/mil_manager.nro",
+            "url": "https://github.com/nekkk/mil-manager/releases/download/v2.0.0/mil_hub.nro",
             "type": "update",
             "dest": "/switch/GerenciadorMIL/mil_manager.nro"
         }
     ],
-    "changelog": "https://github.com/nekkk/mil-manager/releases/tag/v1.0"
+    "changelog": "v2.0.0\\nNovidades do app da MIL\\n\\n- Nova interface\\n- Facilidade para ordenar o catálogo\\n- Instalação de NSP através da aba \"Sobre\"\\n- Atualização automática de versões do aplicativo\\n\\n Como instalar\\n\\n1. Copie mil_hub.nro para sdmc:/switch/mil_hub/ no cartão SD.\\n2. Abra o MIL Hub- pelo menu de homebrew.\\n3. (Opcional) Na aba Sobre, instale o atalho na tela inicial do console.\\n\\nAs próximas versões chegam pelo próprio aplicativo.\\n\\nO MIL Hub usa a própria pasta (sdmc:/switch/mil_hub/). Na primeira execução, ele copia os registros do que já foi instalado pelo app anterior (mil_manager), que continua funcionando normalmente.\\n\\nhttps://github.com/nekkk/mil-manager/releases/tag/v1.0"
 }
