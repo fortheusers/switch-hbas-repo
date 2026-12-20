@@ -4,11 +4,11 @@
         "title": "MenuMusicNX",
         "author": "Fimochi",
         "category": "tool",
-        "version": "1.0.1",
+        "version": "1.2.0",
         "url": "https://github.com/Fimochi/MenuMusicNX",
         "license": "GPLv2",
         "description": "Proper Home Music for Switch",
-        "details": "HOME Menu background music for Nintendo Switch.\\n\\nMenuMusicNX automatically plays music while the HOME Menu is in the foreground, pauses when you launch a game, and resumes from the same position when you return HOME. Version 1.0.1 adds a smooth fade-out when entering games and fade-in when returning to HOME.\\n\\nFeatures:\\n\u2022 Automatic HOME Menu/game detection\\n\u2022 Smooth fade-in/out transitions\\n\u2022 MP3, FLAC and WAV support\\n\u2022 Tesla music browser\\n\u2022 Startup playlists\\n\u2022 Volume control\\n\u2022 No manual play/pause required\\n\\nMenuMusicNX is a fork of sys-tune, redesigned specifically for HOME Menu music using pdm:qry focus events and qlaunch detection.\\n\\nIMPORTANT: MenuMusicNX uses the same sysmodule title as sys-tune and will overwrite an existing sys-tune installation, so uninstall sys-tune first.\\n\\nTested on Atmosph\u00e8re firmware 20.1.5.\\n\\nBring proper HOME Menu music to your Switch \u2014 like the Wii, Wii U and 3DS!\\n\\n\\n...o yeah also theres the github page for more info: https://github.com/Fimochi/MenuMusicNX"
+        "details": "HOME Menu background music for Nintendo Switch.\\n\\nMenuMusicNX automatically plays music while the HOME Menu is in the foreground, pauses when you launch a game, and resumes from the same position when you return HOME. Version 1.0.1 adds a smooth fade-out when entering games and fade-in when returning to HOME.\\n\\nFeatures:\\n• Automatic HOME Menu/game detection\\n• Smooth fade-in/out transitions\\n• MP3, FLAC and WAV support\\n• Tesla music browser\\n• Startup playlists\\n• Volume control\\n• No manual play/pause required\\n\\nMenuMusicNX is a fork of sys-tune, redesigned specifically for HOME Menu music using pdm:qry focus events and qlaunch detection.\\n\\nIMPORTANT: MenuMusicNX uses the same sysmodule title as sys-tune and will overwrite an existing sys-tune installation, so uninstall sys-tune first.\\n\\nTested on Atmosphère firmware 20.1.5.\\n\\nBring proper HOME Menu music to your Switch — like the Wii, Wii U and 3DS!\\n\\n\\n...o yeah also theres the github page for more info: https://github.com/Fimochi/MenuMusicNX"
     },
     "assets": [
         {
@@ -20,7 +20,7 @@
             "url": "screen.png"
         },
         {
-            "url": "https://github.com/Fimochi/MenuMusicNX/releases/download/v1.0.1/MenuMusicNX-1.0.1.zip",
+            "url": "https://github.com/Fimochi/MenuMusicNX/releases/download/v1.2.0/MenuMusicNX-1.2.0-a705748.zip",
             "type": "zip",
             "zip": [
                 {
@@ -31,5 +31,5 @@
             ]
         }
     ],
-    "changelog": "Smooth fade in/out when pausing for games or resuming on HOME (~500 ms)."
+    "changelog": "v1.2.0\\nOK SO FINALLY I HAVE HAD TIME so here are a bunch of bugfixes to make this work TRULY well (merged from tobedecided0601's MenuMusicNX fork https://github.com/tobedecided0601/MenuMusicNX). Here are the people to thank for doing this release's bugfixes and new features: \\n\\n- nekojin116 - added feature of pausing music when opening applets\\n-  CLAPD - fixed menu music playing in certain scenarios such as during startup, plugging and unplugging a charger, error codes, controller pairing screens, and more, making the module more refined (I kinda just copied their message about what they changed sorry about that but I AM VERY GRATEFUL I SWEAR THX FOR THESE CHANGES :) )\\n- tobedecided0601 - made a fork including the changes of the 2 people above as well as LOTS of other changes\\n\\nTHANKS TO YOU 3 for making these changes so here is a medal for each of you as a token of appreciation 🏅🏅🏅\\n(Btw if I've credited u guys wrong lmk and ill change these credits)\\n\\nSo what has changed?\\n\\n- There are now less crashes and bugs\\n- MenuMusicNX doesnt just play whenever ANY applet shows up FOR EXAMPLE there being music when using the keyboard in games which can be annoying so that is fixed\\n- There is now an option if you want to play music in applets on the home menu such as in the album or mii maker\\n- There is a debug option to show a an applet hud\\n\\nSO YEAH again thx for this release and ill see u later BYEEE\\n\\nOk now AI release notes:\\n\\n What's Changed\\n- Merge v1.2.0 changes for big fix by @Fimochi in https://github.com/Fimochi/MenuMusicNX/pull/6\\n- Applets music pause update : Music pauses when opening applets by @nekojin116 in https://github.com/Fimochi/MenuMusicNX/pull/2\\n\\n New Contributors\\n- @Fimochi made their first contribution in https://github.com/Fimochi/MenuMusicNX/pull/6\\n- @nekojin116 made their first contribution in https://github.com/Fimochi/MenuMusicNX/pull/2\\n\\nSmooth fade in/out when pausing for games or resuming on HOME (~500 ms)."
 }
