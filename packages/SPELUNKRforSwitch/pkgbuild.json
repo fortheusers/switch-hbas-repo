@@ -1,0 +1,29 @@
+{
+    "package": "SPELUNKRforSwitch",
+    "info": {
+        "title": "SPELUNKR for Switch",
+        "author": "thelogicalshaman",
+        "category": "_misc",
+        "version": "1.1.0",
+        "url": "https://github.com/Weigh13/spelunkr-switch",
+        "license": "GPLv3",
+        "description": "Free 24/7 retro cable TV (spelunkr.tv)",
+        "details": "spelunkr.tv is free 24/7 cable TV built from the Internet Archive: themed channels of old broadcasts, Saturday-morning cartoons, commercials, game shows and B-movies, playing on a \"live\" schedule so everyone tuned in sees the same thing at the same time. It has an old-school TV guide, plus live chat and reactions.\\n\\nSPELUNKR for Switch is a free, unofficial fan app that puts spelunkr.tv on your Switch.\\n\\nFrom spelunkr.tv:\\n\\n\"Live\" TV channels streamed from the Internet Archive, in sync with the website\\nOld-school TV guide with what's on now and next\\nLive chat and reactions over the picture\\n\\nAdded for the Switch:\\n\\nRetro TV sets (50s to 90s) and cozy rooms to watch them in, or plain full screen\\nUse a New 3DS running SPELUNKR for 3DS as your remote and second screen\\nCaptions, favorites, profiles and a sleep timer\\n\\nAI use: Mostly AI-generated. AI also used for: icon/banner art."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/Weigh13/spelunkr-switch/releases/download/v1.1.0/spelunkr.nro",
+            "type": "update",
+            "dest": "/switch/SPELUNKRforSwitch/spelunkr.nro"
+        }
+    ],
+    "changelog": ""
+}
