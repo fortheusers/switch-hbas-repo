@@ -1,0 +1,35 @@
+{
+    "package": "CecPilot",
+    "info": {
+        "title": "CecPilot",
+        "author": "manihunny",
+        "category": "_misc",
+        "version": "1.0",
+        "url": "https://github.com/manihunny/CecPilot",
+        "license": "MIT",
+        "description": "HDMI-CEC TV remote overlay",
+        "details": "CecPilot is an Ultrahand/Tesla overlay plus Atmosphere sysmodule that controls your TV over HDMI-CEC from a docked Nintendo Switch.\\n\\nFeatures:\\n- TV Off + console sleep\\n- TV Off only\\n- Console sleep without turning the TV off\\n- TV Wake\\n- Volume up / down / mute (buttons, L/R, D-Pad, stick)\\n\\nRequires Atmosphere, Ultrahand or Tesla Menu, and a CEC-capable TV. Includes a VI IPS patch so CEC frames are actually transmitted. Reboot after install. UI: English and Russian.\\n\\nAI use: Co-written with AI. AI also used for: description text."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/manihunny/CecPilot/releases/download/v1.0/CecPilot-sdout.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        }
+    ],
+    "changelog": "Initial public release: TV power, console-only sleep, volume/mute."
+}
