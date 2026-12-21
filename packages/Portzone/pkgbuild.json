@@ -1,0 +1,34 @@
+{
+    "package": "Portzone",
+    "info": {
+        "title": "Portzone",
+        "author": "JohnUzoka",
+        "category": "tool",
+        "version": "0.1.9",
+        "url": "https://github.com/JohnUzoka/portzone-nx",
+        "license": "MIT",
+        "description": "Switch native ports manager",
+        "details": "Switch manager for GitHub game ports that need your own game files\\n\\nAI use: AI-assisted. AI also used for: icon/banner art."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/JohnUzoka/portzone-nx/releases/download/v0.1.9/portzone-switch2.nro",
+            "type": "update",
+            "dest": "/switch/Portzone/portzone-switch2.nro"
+        },
+        {
+            "url": "https://github.com/JohnUzoka/portzone-nx/releases/download/v0.1.9/portzone.nro",
+            "type": "update",
+            "dest": "/switch/Portzone/portzone.nro"
+        }
+    ],
+    "changelog": ""
+}
