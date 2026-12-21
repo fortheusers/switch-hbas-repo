@@ -1,0 +1,35 @@
+{
+    "package": "SwitchGallery",
+    "info": {
+        "title": "Switch Gallery",
+        "author": "esoft",
+        "category": "_misc",
+        "version": "0.4.1",
+        "url": "https://github.com/esoftacc/SwitchGalleryLayout",
+        "license": "GPLv2",
+        "description": "Browse Switch screenshots in-game",
+        "details": "Browse your Nintendo Switch Album in fullscreen while your game or app is still open. Switch Gallery opens on your latest screenshot and combines up to 1,000 recent Album entries from system memory and microSD into one timeline. Screenshots keep their original aspect ratio, and video entries appear as placeholders.\\n\\nPress Left or Right on the D-pad or left stick to browse, Y to show or hide the controls, and B to close.\\n\\nRequires Atmosph\u00e8re with Tesla Menu or Ultrahand Overlay. Open the overlay menu and select Switch Gallery\\n\\nAI use: Co-written with AI."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/esoftacc/SwitchGalleryLayout/releases/download/v0.4.1/SwitchGallery-v0.4.1.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        }
+    ],
+    "changelog": "Initial Homebrew App Store release. Browse screenshots from system memory and microSD in a fullscreen overlay for Tesla Menu and Ultrahand."
+}
