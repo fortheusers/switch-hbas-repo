@@ -1,0 +1,35 @@
+{
+    "package": "QuickDeck",
+    "info": {
+        "title": "QuickDeck",
+        "author": "manihunny",
+        "category": "_misc",
+        "version": "1.0",
+        "url": "https://github.com/manihunny/QuickDeck",
+        "license": "MIT",
+        "description": "Quick Wi-Fi / BT / NFC / brightness",
+        "details": "QuickDeck is an Ultrahand/Tesla overlay for quick system settings on Nintendo Switch.\\n\\nFeatures:\\n- Wi-Fi, Bluetooth, and NFC toggles (hardware-confirmed state)\\n- Brightness - / + in 10% steps\\n- Auto-brightness toggle\\n\\nRequires Atmosphere and Ultrahand Overlay or Tesla Menu + nx-ovlloader. UI: English and Russian (follows Ultrahand language).\\n\\nAI use: Co-written with AI. AI also used for: description text."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/manihunny/QuickDeck/releases/download/v1.0/QuickDeck-sdout.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        }
+    ],
+    "changelog": "Initial public release: Wi-Fi, Bluetooth, NFC toggles and brightness controls."
+}
