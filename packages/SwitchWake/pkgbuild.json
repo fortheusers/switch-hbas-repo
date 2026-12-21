@@ -1,0 +1,26 @@
+{
+  "package": "SwitchWake",
+  "info": {
+    "title": "SwitchWake",
+    "author": "akunilovskii",
+    "category": "advanced",
+    "version": "0.5.1",
+    "url": "https://github.com/akunilovskii/SwitchWake",
+    "license": "GPLv2",
+    "binary": "/switch/SwitchWake/SwitchWake.nro",
+    "description": "Wake your Nintendo Switch with a Bluetooth LE controller",
+    "details": "Open SwitchWake, start a scan and turn on your controller in Bluetooth mode. Pick it from the list and confirm its public BLE address. SwitchWake checks the running Bluetooth driver and asks before installing its own sysmodule and Bluetooth patch. You can change the controller, disable wake or remove the module in the app.\n\nRequires Atmosphère, stock MissionControl and the Bluetooth build from Horizon 20.1.0 on an original-generation Switch. Horizon 23.x is unsupported. Discovery and wake were tested with an 8BitDo Ultimate 2 Wireless. Only one public BLE address is supported. A USB receiver alone cannot wake the console.\n\nBack up the SD card first. Restart after changing the setup. To uninstall, choose Remove SwitchWake in the app before deleting it from the store. English and Russian UI.\n\nПробуждение Nintendo Switch с Bluetooth-геймпада. Нужны Atmosphère, штатный MissionControl и сборка Bluetooth из Horizon 20.1.0. Сохрани копию SD-карты. В мастере нажми «Найти геймпад», включи его в режиме Bluetooth и выбери в списке. После настройки перезагрузи консоль. Перед удалением мастера выбери в нём «Удалить SwitchWake»."
+  },
+  "changelog": "Kept the wake client active after repeat registration and added recovery diagnostics to the sleep log.",
+  "assets": [
+    {
+      "url": "https://github.com/akunilovskii/SwitchWake/releases/download/v0.5.1/SwitchWake.nro",
+      "dest": "/switch/SwitchWake/SwitchWake.nro",
+      "type": "update"
+    },
+    {
+      "url": "https://github.com/akunilovskii/SwitchWake/releases/download/v0.5.1/icon.png",
+      "type": "icon"
+    }
+  ]
+}
