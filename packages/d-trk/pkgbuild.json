@@ -1,0 +1,45 @@
+{
+    "package": "d-trk",
+    "info": {
+        "title": "D-TRK",
+        "author": "deemonoise",
+        "category": "tool",
+        "version": "2.4.0",
+        "url": "https://github.com/deemonoise/D-TRK",
+        "license": "GPLv3",
+        "description": "16-track music tracker & synthesizer with 720p Studio Deck UI",
+        "details": "D-TRK is a 16-track, 16-pattern music tracker with a built-in synthesizer, sampler, and live performance effects - featuring a 1280x720 multitouch Studio Deck interface and native 48 kHz audout audio on Nintendo Switch.\n\nFeatures:\n- 16 tracks, 4 to 128 steps, per-track length and speed (polymeter), grooves, humanize, microtonal tunings, 6 FX lanes per step, and Motion REC\n- Built-in synth engines: FM (8 machines), DRUM (24 machines), SYNTH (VA + Wavetable), STRING (physical modeling), SAMPLE (with slicing and editor), CHIP (SID / AY-3-8910), LOFI (45 bytebeat formulas + APC), and 16-lane KIT\n- 582 factory presets, Dice arrangement generator (46 styles), ARP / CHORDS / BASS / GEN / MUT generators\n- Studio Deck 1280x720 multitouch UI (scales cleanly to 1080p docked): 8 live PERF / MUTE / PADS touch pads, Scene A/B Crossfader, XY PAD and 4 real-time KNOBS\n- Full Joy-Con / Pro Controller support (1:1 A/B/X/Y, L/R tabs, ZL/ZR views/tracks, Right Stick + R3 for XY PAD / KNOBS) plus direct touchscreen\n- Projects, WAV samples, presets, and renders are stored in sdmc:/switch/d-trk/userdata/"
+    },
+    "changelog": "v2.4.0\n- Initial Nintendo Switch release\n- 1280x720 (16:9) Studio Deck multitouch UI and FULL 1080x720 mode\n- Native libnx audout 48 kHz audio engine on a dedicated CPU core with exact 44.1 to 48 kHz Catmull-Rom resampling\n- 1:1 Joy-Con / Pro Controller controls, Right Stick + R3 for XY PAD / KNOBS, native battery readout, and clean HOME exit",
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "screen1.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "screen2.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "screen3.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "screen4.png"
+        },
+        {
+            "url": "https://github.com/deemonoise/D-TRK/releases/download/v2.4.0/d-trk.nro",
+            "type": "update",
+            "dest": "/switch/d-trk/d-trk.nro"
+        }
+    ]
+}
