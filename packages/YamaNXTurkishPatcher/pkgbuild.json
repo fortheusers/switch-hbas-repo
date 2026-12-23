@@ -4,7 +4,7 @@
         "title": "YamaNX - Turkish Patcher",
         "author": "SertAy",
         "category": "tool",
-        "version": "2.2.0",
+        "version": "2.5.0",
         "url": "https://github.com/sertay1/YamaNX",
         "license": "n/a",
         "description": "Easy Turkish game localization",
@@ -20,7 +20,7 @@
             "url": "screen.png"
         },
         {
-            "url": "https://github.com/sertay1/YamaNX/releases/download/v2.2.0/YamaNX.nro",
+            "url": "https://github.com/sertay1/YamaNX/releases/download/v2.5.0/YamaNX.nro",
             "type": "update",
             "dest": "/switch/YamaNXTurkishPatcher/YamaNX.nro"
         },
