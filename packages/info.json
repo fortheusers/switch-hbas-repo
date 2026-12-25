@@ -1,0 +1,12 @@
+{
+    "name": "FNAP",
+    "author": "Vinicios Morais Espindola",
+    "category": "game",
+    "description": "Jogo de terror estilo FNAF feito por Vinicios: sobreviva 7 noites no restaurante.",
+    "details": "FNAP e um jogo de terror no estilo Five Nights at Freddy's, criado por Vinicios Morais Espindola, com personagens, cenarios e historia proprios: LEFT, SQUIRREL, LE GRAN PHOENIX, GOLDEN DOG, CUKITU, CATAPIM, BOXE e CATAPOLI.\\n\\nSobreviva 7 noites no escritorio: feche as portas, acenda as luzes, vigie as cameras e a ventilacao, e economize energia. Tem cutscenes, jumpscares animados, sons das acoes e um Final Verdadeiro para quem terminar a Noite 7 com menos de 20 de energia e encontrar o Phoenix.\\n\\nControles: toque na tela igual ao celular e botoes (L/R portas, ZL/ZR luzes, Y ventilacao, X cameras, + sai).",
+    "license": "MIT",
+    "title": "FNAP",
+    "url": "https://github.com/passatempohub/FNAP",
+    "version": "2.9.1",
+    "binary": "/switch/FNAP/FNAP.nro"
+}
