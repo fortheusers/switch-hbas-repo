@@ -1,0 +1,52 @@
+{
+  "package": "MK8DX8P",
+  "info": {
+    "title": "MK8DX 8 Players",
+    "author": "Papux200",
+    "category": "tool",
+    "version": "0.12.1",
+    "url": "https://github.com/TomasUribe/mk8dx-8p",
+    "license": "GPLv2",
+    "binary": "/switch/mk8dx-8p.nro",
+    "description": "5-8 player split screen for Mario Kart 8 Deluxe",
+    "details": "Play Mario Kart 8 Deluxe with 5 to 8 players in split screen on an original Nintendo Switch. The package installs the mod and an app that turns it on and off.\\n\\n- 5, 6, 7 or 8 players, picked in the normal Multiplayer menu\\n- A view for everyone, with their own items, coins, laps and position\\n- Everyone picks their character, colour and kart at the same time\\n- VS Race, Grand Prix and Balloon Battle\\n- Anyone can pause and change their own assists\\n\\nYou need: Atmosphere, your own copy of the game with the v23 update (with any other version the mod does nothing) and a controller for each player.\\n\\nBack up your save and stay offline: playing online with a modified game can get your console banned. The mod is on after installing. It uses exefs/subsdk9 and main.npdm in the game's contents folder, so it replaces another mod that uses the same files.\\n\\nTested: 0.12.0 passed an automatic test with 2 to 8 players on a real Switch, docked. The assist button fix in 0.12.1 and the on/off app have only been tested in an emulator so far.\\n\\nNo game code or assets included. Unofficial fan project, not affiliated with or endorsed by Nintendo.\\n\\nAI use: Mostly AI-generated. AI also used for: icon/banner art, description text."
+  },
+  "changelog": "v0.12.1\\n- Players 5-8: the assist buttons on the kart screen (smart steering, auto-accelerate, motion controls) now change their own settings\\n\\nv0.12.0\\n- About 60 fps with 7 and 8 players\\n- Fixed a loud noise in some races\\n- New app to turn the mod on and off",
+  "assets": [
+    {
+      "type": "icon",
+      "url": "icon.png"
+    },
+    {
+      "type": "banner",
+      "url": "screen.png"
+    },
+    {
+      "type": "screenshot",
+      "url": "screen1.png"
+    },
+    {
+      "type": "screenshot",
+      "url": "screen2.png"
+    },
+    {
+      "type": "screenshot",
+      "url": "screen3.png"
+    },
+    {
+      "type": "screenshot",
+      "url": "screen4.png"
+    },
+    {
+      "url": "https://github.com/TomasUribe/mk8dx-8p/releases/download/v0.12.1/mk8dx-8p-0.12.1.zip",
+      "type": "zip",
+      "zip": [
+        {
+          "path": "/**/*",
+          "dest": "/",
+          "type": "update"
+        }
+      ]
+    }
+  ]
+}
