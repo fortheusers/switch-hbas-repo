@@ -4,7 +4,7 @@
         "title": "Honeydew",
         "author": "FrcJules",
         "category": "emu",
-        "version": "0.5.1",
+        "version": "0.6.0",
         "url": "https://github.com/FrcJules/honeydew",
         "license": "GPLv3",
         "description": "Nintendo DS emulator, based on melonDS",
@@ -20,7 +20,7 @@
             "url": "screen.png"
         },
         {
-            "url": "https://github.com/FrcJules/honeydew/releases/download/v0.5.1/Honeydew-0.5.1.zip",
+            "url": "https://github.com/FrcJules/honeydew/releases/download/v0.6.0/Honeydew-0.6.0.zip",
             "type": "zip",
             "zip": [
                 {
@@ -46,5 +46,5 @@
             ]
         }
     ],
-    "changelog": "0.5.1: the move from switch/melonDS-Switch/ leaves the old .nro favourite mark in place. 0.5.0: renamed from melonDS Switch to Honeydew (new name, icon and SD folder switch/Honeydew/; settings and saves are moved from switch/melonDS-Switch/ automatically). Emulation unchanged from 0.4.1: JIT, GLES3 2x renderer, CPU Auto, touch cursor, per-game settings, compressed save states."
+    "changelog": "v0.6.0\\nHoneydew 0.6.0: Nintendo DS emulator for Switch, based on melonDS (GPL-3.0).\\n\\n New\\n- English interface- (by @tanner02, 3): choose French or English in Settings > Language- (Réglages > Langue) on the home screen, or in the in-game menu. It applies at once and is remembered, also when a game is opened from Sphaira. Game titles follow the chosen language.\\n\\nFrench stays the default; the emulated DS firmware language is unchanged. Emulation is the same as in 0.5.1.\\n\\n Install or update\\nCopy switch/Honeydew/honeydew.nro to sdmc:/switch/Honeydew/. Your settings, saves and states are kept. Start hbmenu or Sphaira in application mode- (hold R while starting a game).\\n\\nComing from melonDS Switch (0.4.1 or older): your files are moved from sdmc:/switch/melonDS-Switch/ at the first start.\\n\\nNo game, BIOS, firmware or key is included. This port was written with an AI assistant (Claude), directed and tested on real hardware by FrcJules. It is unofficial: please do not report its bugs to the melonDS team.\\n\\n0.5.1: the move from switch/melonDS-Switch/ leaves the old .nro favourite mark in place. 0.5.0: renamed from melonDS Switch to Honeydew (new name, icon and SD folder switch/Honeydew/; settings and saves are moved from switch/melonDS-Switch/ automatically). Emulation unchanged from 0.4.1: JIT, GLES3 2x renderer, CPU Auto, touch cursor, per-game settings, compressed save states."
 }
