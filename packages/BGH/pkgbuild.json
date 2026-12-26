@@ -1,0 +1,50 @@
+{
+    "package": "BGH",
+    "info": {
+        "title": "BGH",
+        "author": "vystoria",
+        "category": "tool",
+        "version": "1.5.3",
+        "url": "https://github.com/vystoria/BGH",
+        "license": "MIT",
+        "description": "BIOS-style boot logo maker for hekate",
+        "details": "BGH turns your hekate boot logo into an old-school BIOS screen with your console's real specs, right on the Switch. No PC or website needed.\\n\\n- Classic Award-style and AMI POST layouts\\n- Eight screen styles with full-screen preview\\n- Halloween and New Year screens that can switch by date (Classic only, installs a small Atmosphere background module)\\n- Keeps a backup of your old boot logo\\n\\nRequires hekate with Auto Boot and Boot time delay set. MIT, a C port of bootscreennx. Not affiliated with Nintendo.\\n\\nAI use: Mostly AI-generated. AI also used for: icon/banner art.",
+        "binary": "/switch/BGH/BGH.nro"
+    },
+    "changelog": "v1.5.3\\n- Fixed halloween / newyear set in config.ini saving a plain VGA picture.\\n- Just opening the app no longer installs or re-enables the holiday module.\\n- New Year screen: nothing overlaps the text any more.",
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "screen1.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "screen2.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "screen3.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "screen4.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "screen5.png"
+        },
+        {
+            "type": "update",
+            "url": "https://github.com/vystoria/BGH/releases/download/v1.5.3/BGH.nro",
+            "dest": "/switch/BGH/BGH.nro"
+        }
+    ]
+}
