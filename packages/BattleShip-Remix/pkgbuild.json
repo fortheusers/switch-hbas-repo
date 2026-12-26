@@ -4,17 +4,17 @@
         "title": "BattleShip-Remix",
         "author": "lucasliet",
         "category": "game",
-        "version": "2.0.1-port.17",
+        "version": "2.0.1-port.18",
         "url": "https://github.com/lucasliet/BattleShip-remix",
         "binary": "/switch/BattleShip-Remix/BattleShip-Remix.nro",
         "license": "MIT",
         "description": "Native port of Smash Remix. Needs your own ROM.",
         "details": "NOTE: no game data is included, and the console cannot read a ROM. Before the first launch, run the BattleShip-Remix desktop build (Windows, macOS or Linux) of the same release with your own Smash Remix 2.0.1 ROM. It extracts BattleShip-Remix.o2r and BattleShip-Remix.o2r.recipe: copy both files to /switch/BattleShip-Remix/ on the SD card.\\n\\nLaunch it in full-memory mode (hold R while opening an installed game). Applet mode does not have enough memory.\\n\\nBattleShip-Remix is a native port of Smash Remix 2.0.1, the Super Smash Bros. (N64) mod, built on JRickey's BattleShip, the VetriTheRetri/ssb-decomp-re decompilation, libultraship and Torch. The Remix code runs natively, not in an emulator.\\n\\nFeatures:\\n- The Smash Remix fighters, stages, stage hazards and items\\n- Remix 1P, All-Star, Multi-Man, Cruel Multi-Man, Home-Run Contest, Bonus 3, King of the Hill, Smashketball, Tag Team, Stamina, Tug of War and 12-Character Battle\\n- The Remix Training mode, settings, music and voices\\n- Built-in updater\\n\\nAfter an update, the game says so at startup if it needs newly extracted files. In that case, extract them again with the desktop build of the new release and replace both files.\\n\\nThis is a community fork. It is not made or supported by the BattleShip author, the Smash Remix team or the Harbour Masters. Report problems at https://github.com/lucasliet/BattleShip-remix/issues"
     },
-    "changelog": "v2.0.1-port.17\\n- Level 10 CPUs can use stick jumps with Disable Tap Jump enabled\\n- Polygon selection and victory poses use the Smash Remix menu scripts\\n- 1P Game Co-op has its own character select, and its CPU ally keeps the player panel options\\n- Co-op Friendly Fire works on the 1P Game Co-op battle stages again\\n- The announcer no longer says Mario for an empty slot\\n\\nThe extracted files did not change in this release: keep the BattleShip-Remix.o2r and .recipe you already have.",
+    "changelog": "v2.0.1-port.18\\n- Fewer short freezes during play: the game no longer waits for its log to be written in the middle of a frame\\n- Texture packs no longer freeze the game while they load\\n- Holding B on controllers 3 and 4 leaves the 12-Character Battle character select again\\n- The pause legends keep their texts after the first pause of a match\\n\\nThe extracted files did not change in this release: keep the BattleShip-Remix.o2r and .recipe you already have.",
     "assets": [
         {
-            "url": "https://github.com/lucasliet/BattleShip-remix/releases/download/v2.0.1-port.17/BattleShip-Remix-switch.zip",
+            "url": "https://github.com/lucasliet/BattleShip-remix/releases/download/v2.0.1-port.18/BattleShip-Remix-switch.zip",
             "type": "zip",
             "zip": [
                 {
