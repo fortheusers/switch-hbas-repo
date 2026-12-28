@@ -1,0 +1,29 @@
+{
+    "package": "AnyCloud",
+    "info": {
+        "title": "AnyCloud",
+        "author": "xbw12138",
+        "category": "tool",
+        "version": "2.0.5",
+        "url": "https://github.com/xbw12138/AnyCloud",
+        "license": "MIT",
+        "description": "Cloud drive client for Nintendo Switch",
+        "details": "AnyCloud is a cloud drive client for the Nintendo Switch, built with borealis and libmpv.\\n\\nSupported drives: Quark, Aliyun Drive, 115 and Baidu Netdisk, switchable at any time.\\n\\nFeatures:\\n- Browse folders; create, rename, move and delete files\\n- Upload files from the SD card to your drive, with progress and results in the Transfers page\\n- Stream videos with hardware decoding, external and embedded subtitles, audio track and quality switching, speed control and resume\\n- Read PDF (paging, zoom, pan) and EPUB (auto wrapping, images, chapters) straight from the drive\\n- View images full size, L / R to page\\n- Queue downloads to the SD card, play them right after they finish, unzip archives\\n- Built-in network log for troubleshooting\\n\\nRequires network access and a logged-in cloud drive account.\\n\\nAI use: Mostly AI-generated. AI also used for: icon/banner art, description text."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/xbw12138/AnyCloud/releases/download/2.0.5/cloud.nro",
+            "type": "update",
+            "dest": "/switch/AnyCloud/cloud.nro"
+        }
+    ],
+    "changelog": "1.8.0: upload files from the SD card, PDF/EPUB reader, image viewer, unified Transfers page, refresh button, and fixes for playback, upload and delete on Baidu, Aliyun and Quark."
+}
