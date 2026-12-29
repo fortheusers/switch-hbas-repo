@@ -4,7 +4,7 @@
         "title": "SwitchDeck",
         "author": "SertAy",
         "category": "tool",
-        "version": "1.0.0",
+        "version": "1.0.2",
         "url": "https://github.com/sertay1/switchdeck",
         "license": "All Rights Reserved",
         "description": "Turn your Switch into a Stream Deck",
@@ -20,7 +20,7 @@
             "url": "screen.png"
         },
         {
-            "url": "https://github.com/sertay1/switchdeck/releases/download/v1.0.0/SwitchDeck_v1.0.0.zip",
+            "url": "https://github.com/sertay1/switchdeck/releases/download/v1.0.2/SwitchDeck.nro",
             "type": "zip",
             "zip": [
                 {
@@ -36,5 +36,5 @@
             ]
         }
     ],
-    "changelog": ""
+    "changelog": "v1.0.2\\nEN What’s new\\n\\n- Updates inside the app:- SwitchDeck can now download and install new versions itself. Open Settings → Update → Check Updates. The file is checked before it replaces the old version, and your settings and pairing are kept.\\n\\n 📦 Installation\\n\\n- First install:- Extract SwitchDeck_v1.0.2.zip, copy the included switch folder to the root of your SD card, and launch SwitchDeck from the Homebrew Menu.\\n- Updating from v1.0.0 or v1.0.1:- Copy SwitchDeck.nro to SD:/switch/SwitchDeck/ and replace the old file one last time. Later versions can be installed from the app. v1.0.0 cannot detect new versions.\\n\\n\\n\\n TR Yenilikler\\n\\n- Uygulama içinden güncelleme:- SwitchDeck yeni sürümleri artık kendisi indirip kurabiliyor. Ayarlar → Güncelleme → Güncellemeleri Denetle- bölümünü açın. Dosya eskisinin yerine geçmeden önce denetlenir, ayarlarınız ve eşleştirmeniz korunur.\\n\\n 📦 Kurulum\\n\\n- İlk kurulum:- SwitchDeck_v1.0.2.zip dosyasını açın. İçindeki switch klasörünü SD kartın köküne kopyalayın ve SwitchDeck’i Homebrew Menu’den başlatın.\\n- v1.0.0 veya v1.0.1’den güncelleme:- SwitchDeck.nro dosyasını son bir kez elle SD:/switch/SwitchDeck/ klasöründeki eski dosyanın üzerine kopyalayın. Sonraki sürümler uygulamadan kurulabilir. v1.0.0 yeni sürümleri göremez."
 }
