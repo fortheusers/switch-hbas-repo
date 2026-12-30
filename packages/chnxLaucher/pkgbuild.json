@@ -1,0 +1,35 @@
+{
+    "package": "chnxLaucher",
+    "info": {
+        "title": "chnxLaucher",
+        "author": "hallanbrito",
+        "category": "tool",
+        "version": "0.3.1",
+        "url": "https://github.com/hallanbrito/chnxLaucher",
+        "license": "MIT",
+        "binary": "/switch/chnxLaucher.nro",
+        "description": "Download and install Minecraft Bedrock add-ons on your Switch",
+        "details": "chnxLaucher downloads free Minecraft Bedrock add-ons (.mcpack, .mcaddon, .mcworld and .mctemplate) and installs them directly into your Minecraft save on a modded Switch running Atmosphere - no Realm and no PC needed.\\n\\nBrowse a curated online catalog of free add-ons (One Block, SkyBlock, Cobblemon Bedrock, WorldEdit and more), install local files copied to the SD card, or download from a direct URL typed on the console. Already-installed add-ons are marked in the catalog, current packs are backed up before the save is modified, and installed packs/worlds can be removed from within the app. The app can also update itself from GitHub Releases.\\n\\nAfter installing, open Minecraft and activate the behavior/resource packs in your world settings.\\n\\nNote: the interface is currently in Portuguese (Brazil).\\n\\nOnly free add-ons with direct download links are included - no paid Marketplace content and no DRM circumvention. Java Edition mods (.jar) do not work on Bedrock. Use emuMMC and keep a backup of your save; modifying saves always carries some risk.\\n\\nFan project, not affiliated with Nintendo, Mojang or Microsoft."
+    },
+    "changelog": "0.3.1\\nGraphical full-screen interface, installed add-on indicator in the catalog, download progress bar and self-update from GitHub Releases. Catalog with 30 free add-ons.",
+    "assets": [
+        {
+            "dest": "/switch/chnxLaucher.nro",
+            "type": "update",
+            "url": "https://github.com/hallanbrito/chnxLaucher/releases/download/v0.3.1/chnxLaucher.nro"
+        },
+        {
+            "dest": "/switch/chnxLaucher/catalog_url.txt",
+            "type": "get",
+            "url": "./catalog_url.txt"
+        },
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        }
+    ]
+}
