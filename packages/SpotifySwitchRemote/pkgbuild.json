@@ -1,14 +1,14 @@
 {
     "package": "SpotifySwitchRemote",
     "info": {
-        "title": "Spotify Switch Remote",
+        "title": "Spotify Switch",
         "author": "David Abejon",
         "category": "tool",
-        "version": "0.1.3",
+        "version": "1.0.0",
         "url": "https://github.com/davidabejon/spotify-switch-remote",
-        "license": "MIT",
-        "description": "Control your Spotify playback",
-        "details": "Display and control your Spotify playback from your Nintendo Switch!\\n\\n- Real-time playback state (track, artist, album art)\\n- Artist panel — photo, genres, followers, popularity\\n- Album panel — thumbnail, type, release year, track count, label\\n- Play / pause, previous and next controls\\n- OAuth 2.0 PKCE login flow via QR code (no credentials stored in plaintext)\\n- Auto token refresh in the background"
+        "license": "Apache-2.0",
+        "description": "Play and control Spotify on your Nintendo Switch",
+        "details": "Browse and play your Spotify music on Nintendo Switch, or control playback on another Spotify Connect device. Based on 3DSpotify."
     },
     "assets": [
         {
@@ -20,10 +20,18 @@
             "url": "screen.png"
         },
         {
-            "url": "https://github.com/davidabejon/spotify-switch-remote/releases/download/v0.1.3/spotify-switch.nro",
+            "type": "screenshot",
+            "url": "playing.png"
+        },
+        {
+            "type": "screenshot",
+            "url": "search.png"
+        },
+        {
+            "url": "https://github.com/davidabejon/spotify-switch-remote/releases/download/v1.0.0/spotify-switch.nro",
             "type": "update",
             "dest": "/switch/SpotifySwitchRemote/spotify-switch.nro"
         }
     ],
-    "changelog": "v0.1.3\\nWhat's Changed\\n- Added 'Settings' tab, allowing for language change and logout functionalities\\n- Added touchscreen controls\\n- Fixed fetching HTTP calls using a worker thread so the main UI thread won't get interrupted\\n\\nv0.1.0\\n\\n- Display current activity\\n- Display artist and album info\\n- Display next 4 elements in queue\\n- Display user's information (name, pfp, country...)\\n- Play, pause and skip actions"
+    "changelog": "v1.0.0\\n- Full rewrite based on 3DSpotify, with playback on the Switch and Spotify Connect remote control\\n- Home, search, downloads and offline mode\\n- Lyrics, queue, shuffle, repeat and seeking\\n- Redesigned interface with button and touch controls\\n- New sign-in, playback settings and update check\\n- English and Spanish\\n\\nv0.1.3\\nWhat's Changed\\n- Added 'Settings' tab, allowing for language change and logout functionalities\\n- Added touchscreen controls\\n- Fixed fetching HTTP calls using a worker thread so the main UI thread won't get interrupted\\n\\nv0.1.0\\n\\n- Display current activity\\n- Display artist and album info\\n- Display next 4 elements in queue\\n- Display user's information (name, pfp, country...)\\n- Play, pause and skip actions"
 }
