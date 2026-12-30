@@ -1,0 +1,46 @@
+{
+  "package": "Foyerlight",
+  "info": {
+    "title": "Foyerlight",
+    "author": "Papux200",
+    "category": "tool",
+    "version": "0.3.0",
+    "url": "https://github.com/TomasUribe/foyerlight",
+    "license": "GPLv3",
+    "binary": "/switch/foyerlight/foyerlight.nro",
+    "description": "Player for Stremio addons, with torrents and account sync",
+    "details": "A native player for Stremio addons. Sign in with your Stremio account by scanning a code, and your addons, library and progress sync to the console.\\n\\n- Catalogs, search, library, subtitles, resume and next episode\\n- Direct links, torrents, Usenet, and video inside RAR and ZIP archives, played on the console itself\\n- Video is kept in memory, not on the SD card\\n\\nIt comes with no films, series or stream addons: you see what the addons you install provide.\\n\\nOpen the homebrew menu by holding R while starting a game. From the Album there is little memory left for video.\\n\\nGood to know: when you play a torrent, other peers can see your IP address, and sharing is on unless you turn it off in Settings. Usenet needs your own news server unless the addon has one. The account key and Usenet login are stored unencrypted in config/foyerlight.\\n\\nIndependent project, not made or endorsed by Stremio. The screenshots show a demo catalog with Sintel (c) Blender Foundation, CC BY 3.0.\\n\\nAI use: Mostly AI-generated. AI also used for: icon/banner art, description text."
+  },
+  "changelog": "v0.3.0\\n- Fixed torrents that started very slowly or never\\n- Faster start for torrents and direct links\\n- Steadier motion, and the next episode loads ahead\\n- New setting: Motion blending\\n\\nv0.2.2\\n- Fixed addon subtitles not loading\\n- Fixed direct links over https not playing\\n- Fixed a short pause when progress was saved during playback\\n\\nv0.2.1\\n- First public release",
+  "assets": [
+    {
+      "type": "icon",
+      "url": "icon.png"
+    },
+    {
+      "type": "banner",
+      "url": "screen.png"
+    },
+    {
+      "type": "screenshot",
+      "url": "screen1.png"
+    },
+    {
+      "type": "screenshot",
+      "url": "screen2.png"
+    },
+    {
+      "type": "screenshot",
+      "url": "screen3.png"
+    },
+    {
+      "type": "screenshot",
+      "url": "screen4.png"
+    },
+    {
+      "url": "https://github.com/TomasUribe/foyerlight/releases/download/v0.3.0/foyerlight.nro",
+      "type": "update",
+      "dest": "/switch/foyerlight/foyerlight.nro"
+    }
+  ]
+}
