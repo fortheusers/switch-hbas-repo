@@ -1,0 +1,44 @@
+{
+  "package": "NXtify",
+  "info": {
+    "title": "NXtify",
+    "author": "noesio582",
+    "category": "tool",
+    "version": "0.9.9",
+    "url": "https://github.com/noesio582/NXtify",
+    "license": "GPL-3.0",
+    "binary": "/switch/NXtify/NXtify.nro",
+    "description": "Controller-first music streaming client & background overlay",
+    "details": "NXtify is a controller-first streaming music client and background playback overlay for Nintendo Switch homebrew.\n\nFeatures:\n- Full-screen 60 fps SDL2 app (NXtify.nro) with dynamic OKLab album cover palettes, 44-bar audio spectrum visualizer, Canvas mode, sleep timer, and bilingual UI (English / Espanol)\n- Synchronized lyrics via LRCLIB with local SD caching\n- Library, playlists, liked songs, albums, and artists browsing\n- OAuth 2.0 Device Auth login (spotify.com/pair) with no API keys required\n- Ultrahand / Tesla overlay (NXtify.ovl) and background audio sysmodule (4200000000535754) for in-game playback control\n\nNotes:\n- Requires an active Premium streaming account.\n- Reboot your console after installing so Atmosphere loads the background sysmodule.\n- Recommended: launch NXtify.nro via Title Override (hold R while opening a game) for full memory.\n- Independent, unofficial open-source homebrew project not affiliated with Spotify AB or Nintendo Co., Ltd."
+  },
+  "changelog": "v0.9.9\n- Fix OAuth/playback deadlocks\n- Fix 0-byte oauth.json handling\n- Fix Client-Token header\n\nv0.9.8\n- Migrate authentication to librespot OAuth 2.0 Device Auth (spotify.com/pair)",
+  "assets": [
+    {
+      "type": "icon",
+      "url": "icon.png"
+    },
+    {
+      "type": "banner",
+      "url": "screen.png"
+    },
+    {
+      "type": "screenshot",
+      "url": "screen1.png"
+    },
+    {
+      "type": "screenshot",
+      "url": "screen2.png"
+    },
+    {
+      "url": "https://github.com/noesio582/NXtify/releases/download/v0.9.9/NXtify-v0.9.9-SD-Package.zip",
+      "type": "zip",
+      "zip": [
+        {
+          "path": "/**/*",
+          "dest": "/",
+          "type": "update"
+        }
+      ]
+    }
+  ]
+}
